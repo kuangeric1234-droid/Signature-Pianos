@@ -103,6 +103,20 @@ h2 i:not([class]) {
   line-height: 0.8;
   color: inherit;
 }
+/* A page's h1 names what people search for (SEO audit, 26 Nov 2026). On the service pages the small label over
+   the hero is the h1 and keeps the label's look; the slogan under it is a paragraph that keeps the heading's look.
+   :where() holds these at the specificity the h1 rules above had, so the pages' own classes still win as before. */
+h1.hero-label { font-family: inherit; font-stretch: normal; font-variation-settings: normal; text-wrap: wrap; margin-top: 0; }
+:where(.hero-slogan) { font-stretch: 62.5%; font-variation-settings: 'wdth' 62.5; text-transform: uppercase; letter-spacing: -0.005em; text-wrap: balance; }
+.hero-slogan { font-style: normal !important; font-weight: 500 !important; }
+.hero-slogan em, .hero-slogan i:not([class]) {
+  font-family: var(--font-script) !important;
+  font-style: normal !important;
+  font-weight: 400 !important;
+  text-transform: none !important;
+  letter-spacing: 0 !important;
+}
+:where(.hero-slogan) em, :where(.hero-slogan) i:not([class]) { font-size: 1.2em; line-height: 0.8; color: inherit; }
 /* Card titles and piano names: the same condensed capitals */
 h3 {
   font-family: var(--sp-font-display);
@@ -586,7 +600,7 @@ body.sp-menu-open { overflow: hidden; }
     font-size: 14px;
     font-weight: 500;
   }
-  .sp-bottombar a i { font-size: 18px; }
+  .sp-bottombar a i, .sp-bottombar a .ti { font-size: 18px; }
   .sp-bottombar a.sp-bottombar-book {
     background: var(--ink);
     border-color: var(--ink);

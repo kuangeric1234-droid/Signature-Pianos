@@ -333,6 +333,9 @@ html.intro .ring { animation: fadeIn 1.2s linear both; animation-delay: calc(var
 .qa .h2 .d { font-size: clamp(46px, 5.6vw, 104px); } .qa .h2 .s { font-size: clamp(46px, 5vw, 92px); }
 .qa .ans { grid-column: 8 / -1; align-self: end; }
 .qa .ans p + p { margin-top: 14px; }
+.reads { list-style: none; margin: 0; padding: 0; display: grid; gap: 12px; }
+.reads li { padding-bottom: 12px; border-bottom: 1px solid var(--rule); }
+.reads li:last-child { border-bottom: 0; padding-bottom: 0; }
 .journey { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); margin-top: 6px; }
 .journey li { position: relative; padding-top: 26px; font-size: 14px; line-height: 1.45; color: var(--ink-soft); }
 .journey li::before { content: ''; position: absolute; left: 0; right: 0; top: 7px; height: 1px; background: var(--rule-2); }

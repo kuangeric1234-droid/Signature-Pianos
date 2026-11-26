@@ -57,6 +57,8 @@ const FIXTURE = [
   { ...base, slug: 'yamaha-u1h-3456789', model: 'U1H', year: 1979, price_cents: 429000, deposit_cents: null, status: 'For sale', arriving: false, due_on: null, defects_told: 'A small mark on the lid.', photos: [] },
   { ...base, slug: 'yamaha-ux3-4567890', model: 'UX3', year: 1984, price_cents: 659000, deposit_cents: null, status: 'Reserved', arriving: false, due_on: null, photos: [ph('d1')] },
   { ...base, slug: 'kawai-gl30-5678901', brand: 'Kawai', model: 'GL30', kind: 'Grand', height_cm: null, year: 2012, price_cents: null, deposit_cents: null, status: 'Sold', arriving: true, due_on: '2030-12-05', photos: [ph('e1', 1)] },
+  // the first U3H's twin: the same model, year and price, only the serial differs
+  { ...base, slug: 'yamaha-u3h-7654321', model: 'U3H', year: 1981, price_cents: 549000, deposit_cents: 54900, status: 'For sale', arriving: false, due_on: null, photos: [ph('f1')] },
 ].map(shape)
 const F = render.stock(FIXTURE)
 const pages = [
@@ -89,17 +91,31 @@ for (const [name, html] of pages) {
       const ill = p.photos.filter((_, i) => p.notes[i])
       if ((o.image || []).some((u) => ill.includes(u))) errs.push('an illustration in Product images')
       if (p.priceCents && o.offers && o.offers.price !== (p.priceCents / 100).toFixed(2)) errs.push('Offer price is not the piano\'s')
+      // Google's merchant listings (Search Console, 26 Nov 2026): a photo, a price, an availability it accepts
+      if (!Array.isArray(o.image) || !o.image.length) errs.push('a Product with no image')
+      if (!o.offers || !o.offers.price || !/\/(InStock|PreOrder)$/.test(o.offers.availability || '')) errs.push('a Product whose Offer Google cannot list')
+      if (o.offers && (o.offers.shippingDetails || o.offers.hasMerchantReturnPolicy) || o.aggregateRating || o.review) errs.push('a Product claiming shipping, returns or reviews nobody has published')
     }
   }
   if (name.startsWith('piano/')) {
     const p = FIXTURE.find((x) => 'piano/' + x.slug === name)
     const main = (html.match(/<main[\s\S]*?<\/main>/) || [''])[0]
+    // a Product exactly when Google could list it: for sale, priced, with a real photo
+    const listable = p.status === 'For sale' && !!p.priceCents && p.photos.some((_, i) => !p.notes[i])
+    const product = /"@type":"Product"/.test(html)
+    if (product !== listable) errs.push(listable ? 'no Product for a piano Google could list' : 'a Product for a piano with no real photo, no price, or not for sale')
+    if (!/Read<\/span><\/span><\/span><span class="s"><span class="mk"><span>before you buy/.test(html) || !/href="\/blog\/[a-z0-9-]+"/.test(main)) errs.push('no guides from the Journal')
     if (p.status === 'Sold' && /book-a-viewing|data-open-act/.test(main)) errs.push('a sold piano offers a visit')
     if ((p.status !== 'For sale' || p.arriving) && /data-form="visit"[^>]*data-piano-slug/.test(html)) errs.push('a visit to see a piano that is not in the showroom')
     if (p.notes.some(Boolean) && !html.includes('Illustration of this model. Real photos when it arrives.')) errs.push("an illustration without the office's words")
     if (p.defects && !html.includes(p.defects)) errs.push('the defects every buyer is told of are missing')
   }
   if (errs.length) fail(`${name}: ${errs.join('; ')}`); else ok(`${name}: ${t.length}-character title, ${desc.length}-character description`)
+}
+{ // each piano's page has a title and description of its own, twins included
+  const twins = pages.filter(([n]) => n.startsWith('piano/')).map(([, h]) => [(h.match(/<title>([^<]*)<\/title>/) || [])[1], (h.match(/<meta name="description" content="([^"]*)"/) || [])[1]])
+  const same = (k) => twins.length - new Set(twins.map((x) => x[k])).size
+  if (same(0) || same(1)) fail(`pianos share ${same(0)} titles and ${same(1)} descriptions`); else ok(`${twins.length} pianos, each with its own title and description`)
 }
 
 /* 5. no Mist blue in the new stylesheets */

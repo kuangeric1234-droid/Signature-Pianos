@@ -25,7 +25,12 @@
     { "source": "/instruments.html",    "destination": "/pianos/",          "permanent": true },
     { "source": "/index.html",          "destination": "/",                 "permanent": true },
     { "source": "/pianos",              "destination": "/pianos/",          "permanent": true },
-    { "source": "/pianos/:cat(uprights|grands|yamaha|kawai)", "destination": "/pianos/:cat/", "permanent": true }
+    { "source": "/pianos/:cat(uprights|grands|yamaha|kawai)", "destination": "/pianos/:cat/", "permanent": true },
+    { "source": "/pianos/:slug([a-z0-9]+(?:-[a-z0-9]+)+)/", "destination": "/pianos/:slug", "permanent": true },
+    { "source": "/blog/",               "destination": "/blog",             "permanent": true },
+    { "source": "/blog/:slug/",         "destination": "/blog/:slug",       "permanent": true },
+    { "source": "/about",               "destination": "/about.html",       "permanent": true },
+    { "source": "/services/:page(delivery-warranty|book-a-viewing|tuning-servicing)", "destination": "/services/:page.html", "permanent": true }
   ],
   "rewrites": [
     { "source": "/api/(.*)", "destination": "/api/$1" },
@@ -98,11 +103,19 @@
       "headers": [{ "key": "Cache-Control", "value": "public, max-age=604800, stale-while-revalidate=86400" }]
     },
     {
+      "source": "/media/brand/(.*)",
+      "headers": [{ "key": "Cache-Control", "value": "public, max-age=604800, stale-while-revalidate=86400" }]
+    },
+    {
+      "source": "/css/(.*)",
+      "headers": [{ "key": "Cache-Control", "value": "public, max-age=300, stale-while-revalidate=86400" }]
+    },
+    {
       "source": "/(.*)",
       "headers": [
         { "key": "X-Content-Type-Options", "value": "nosniff" },
         { "key": "X-Frame-Options", "value": "DENY" },
-        { "key": "X-XSS-Protection", "value": "1; mode=block" }
+        { "key": "Referrer-Policy", "value": "strict-origin-when-cross-origin" }
       ]
     }
   ]
