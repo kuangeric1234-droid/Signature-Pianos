@@ -31,8 +31,9 @@
 <link rel="icon" href="/media/brand/favicon.svg" type="image/svg+xml" />
 <link rel="icon" href="/media/brand/favicon-32.png" sizes="32x32" type="image/png" />
 <link rel="apple-touch-icon" href="/media/brand/apple-touch-icon.png" />
+<noscript><style id="rp-noscript">#rp-book[hidden], #rp-start-off[hidden], #rp-none[hidden] { display: block !important; } #rp-start-lead { display: none !important; }</style></noscript>
 </head>
-<body>
+<body class="sp-new">
 
 <!-- sp:header -->
 <div class="spc spc-chrome">
@@ -56,32 +57,98 @@
 </div>
 <!-- /sp:header -->
 
-<main>
-<div class="rp-crumb" role="navigation" aria-label="Breadcrumb"><a href="/piano-rental">Piano rental</a> · <span id="rp-crumb">Rent this piano</span></div>
-<section class="product-hero" id="rp-start">
-<div class="product-hero-inner">
-  <aside class="product-gallery" id="rp-summary" hidden aria-live="polite"></aside>
-  <div class="product-info">
-    <div class="product-eyebrow" id="rp-start-kind">Piano rental</div>
-    <h1 class="product-name" id="rp-start-title">Rent this piano</h1>
-    <p class="product-brand" id="rp-start-lead">Choose how long you want it and tell us where it is going. You read and sign the agreement on the next page.</p>
-    <div class="product-meta-row" id="rp-start-meta" hidden></div>
+<main class="rp-start" id="rp-start">
+<div class="rp-crumb" role="navigation" aria-label="Breadcrumb"><a href="/piano-rental">Piano rental</a><span aria-hidden="true">/</span><span id="rp-crumb" aria-current="page">Rent a piano</span></div>
+<section class="rp-listing">
+  <div class="rp-piano">
+    <div class="rp-gallery" id="rp-summary" hidden></div>
+    <p class="rp-st" id="rp-start-kind" hidden></p>
+    <h1 class="rp-pn" id="rp-start-title">Rent a piano</h1>
+    <p class="rp-pn-sub" id="rp-start-sub" hidden></p>
+    <dl class="rp-specs" id="rp-start-meta" hidden></dl>
+    <div id="rp-none" hidden>
+      <p class="rp-intro">We rent Yamaha U1 and U3 uprights made from 1979 to 1986: the H, M and A series. Our newer Yamahas are for sale only.</p>
+      <div class="rp-models-wrap" id="rp-models-wrap">
+        <div class="rp-models rp-models--big" id="rp-models">
+    <article class="rp-model" data-rp-model="U1">
+      <figure class="rp-model-photo">
+        <img src="/media/rentals/u1a-illustration.webp" srcset="/media/rentals/u1a-illustration-sm.webp 700w, /media/rentals/u1a-illustration.webp 1200w" sizes="(max-width: 699px) 100vw, (max-width: 1180px) 50vw, 25vw" width="1200" height="900" alt="An illustration of a Yamaha U1A upright in polished ebony" loading="lazy">
+        <span class="sp-illustration">Illustration</span>
+      </figure>
+      <div>
+        <h3>Yamaha U1</h3>
+        <p data-rp-about>The classic 121 cm Yamaha. It sits easily under a window and suits a smaller room, with the full 88 notes.</p>
+        <ul>
+          <li><span>Height</span><span>121 cm</span></li>
+          <li><span>Series</span><span>U1H, U1M, U1A</span></li>
+          <li><span>Made</span><span>1979 to 1986</span></li>
+          <li><span>Rent a month</span><span data-rp-rent>$115 to $125</span></li>
+        </ul>
+      </div>
+    </article>
+    <article class="rp-model" data-rp-model="U3">
+      <figure class="rp-model-photo">
+        <img src="/media/rentals/u3h-illustration.webp" srcset="/media/rentals/u3h-illustration-sm.webp 700w, /media/rentals/u3h-illustration.webp 1200w" sizes="(max-width: 699px) 100vw, (max-width: 1180px) 50vw, 25vw" width="1200" height="900" alt="An illustration of a Yamaha U3H upright in polished ebony" loading="lazy">
+        <span class="sp-illustration">Illustration</span>
+      </figure>
+      <div>
+        <h3>Yamaha U3</h3>
+        <p data-rp-about>The classic 131 cm Yamaha. Its taller case holds longer strings, which gives a fuller bass and a bigger sound, for a player who wants the piano to fill the room.</p>
+        <ul>
+          <li><span>Height</span><span>131 cm</span></li>
+          <li><span>Series</span><span>U3H, U3M, U3A</span></li>
+          <li><span>Made</span><span>1979 to 1986</span></li>
+          <li><span>Rent a month</span><span data-rp-rent>$125 to $130</span></li>
+        </ul>
+      </div>
+    </article>
+        </div>
+      </div>
+    </div>
+  </div>
 
-    <div id="rp-start-off" hidden>
-      <p class="rp-stop">We cannot take a rental online just now. Call us on <a href="tel:+61479128955">0479 128 955</a> or <a href="/services/book-a-viewing.html">book a visit</a> and we will sort it out with you.</p>
+  <aside class="rp-book" id="rp-book" aria-label="Rent this piano" hidden>
+    <p class="rp-book-pr" id="rp-book-price" hidden></p>
+    <p class="rp-book-lead" id="rp-start-lead">Choose how long you want it and tell us where it is going. You read and sign the agreement on the next page.</p>
+
+    <div class="rp-off" id="rp-start-off" hidden>
+      <p class="rp-off-pr"><b id="rp-off-rent">$115 to $130</b> a month</p>
+      <dl class="rp-off-facts">
+        <div><dt>Fixed terms</dt><dd>3, 6 or 12 months</dd></div>
+        <div><dt>Delivery and collection</dt><dd>$200 each way</dd></div>
+        <div><dt>Bond, returned</dt><dd>$500</dd></div>
+        <div><dt>Fees and interest</dt><dd>None</dd></div>
+      </dl>
+      <p class="rp-off-say">To rent <span id="rp-off-which">a piano</span>, call <a href="tel:+61479128955">0479 128 955</a> or book a visit, and we'll set it up with you.</p>
+      <div class="rp-off-acts">
+        <a class="rp-btn" href="/services/book-a-viewing.html">Book a visit</a>
+        <a class="rp-btn rp-btn--ol" href="tel:+61479128955">Call 0479 128 955</a>
+      </div>
     </div>
 
     <form id="rp-form" novalidate hidden>
       <fieldset class="rp-fieldset" id="rp-piano-pick" hidden>
         <legend>Your piano</legend>
-        <div class="rp-plans" id="rp-piano-list"></div>
+        <p class="rp-stop" id="rp-not-free" hidden>The piano you chose is not free to rent just now. Choose another below.</p>
+        <div class="rp-plans rp-picks" id="rp-piano-list"></div>
       </fieldset>
 
       <fieldset class="rp-fieldset" id="rp-plan-field">
         <legend>How long</legend>
         <div class="rp-plans" id="rp-plans"></div>
       </fieldset>
-      <dl class="rp-money" id="rp-money"></dl>
+
+      <fieldset class="rp-fieldset">
+        <legend>Start date</legend>
+        <div class="rp-field"><label for="rp-start-on" class="rp-vh">Start date</label><input id="rp-start-on" name="start_on" type="date" required><span class="rp-field-help">Rent runs from the day it is delivered.</span></div>
+        <p class="rp-span" id="rp-span" aria-live="polite" hidden></p>
+      </fieldset>
+
+      <fieldset class="rp-fieldset">
+        <legend>What you pay</legend>
+        <dl class="rp-money" id="rp-money"></dl>
+        <p class="rp-money-note" id="rp-money-note" hidden>All in is the rent, delivery and collection. The bond comes back after the piano does.</p>
+      </fieldset>
 
       <fieldset class="rp-fieldset">
         <legend>You</legend>
@@ -99,7 +166,6 @@
           <div class="rp-field rp-field--wide"><label for="rp-street">Street address</label><input id="rp-street" name="street" autocomplete="street-address" required></div>
           <div class="rp-field"><label for="rp-suburb">Suburb</label><input id="rp-suburb" name="suburb" autocomplete="address-level2" required></div>
           <div class="rp-field"><label for="rp-postcode">Postcode</label><input id="rp-postcode" name="postcode" inputmode="numeric" maxlength="4" autocomplete="postal-code" required></div>
-          <div class="rp-field"><label for="rp-start-on">Start date</label><input id="rp-start-on" name="start_on" type="date" required><span class="rp-field-help">Rent runs from the day it is delivered.</span></div>
         </div>
         <label class="rp-tick"><input type="checkbox" id="rp-steps"><span>It is going to a ground-floor room, with no more than 4 steps to get in.</span></label>
         <div class="rp-stop" id="rp-steps-stop" hidden>
@@ -120,8 +186,24 @@
         <p class="rp-small">Nothing is charged yet. We hold the piano for you while you sign. <a href="/privacy">We value your privacy</a> and will never spam you.</p>
       </fieldset>
     </form>
+  </aside>
+  <div class="rp-piano-more">
+    <div class="rp-about" id="rp-about" hidden>
+      <div id="rp-story-box" hidden><h2>About this piano</h2><p id="rp-story"></p></div>
+      <div id="rp-defects-box" hidden><h2>What should I know?</h2><p id="rp-defects" style="white-space:pre-line"></p></div>
+      <div id="rp-model-box" hidden><h2 id="rp-model-name"></h2><p id="rp-model-about"></p><a class="rp-link" href="/piano-rental/yamaha-u1-u3">The U1 and the U3 compared<svg class="rp-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a></div>
+      <div>
+        <h2>What comes with it</h2>
+        <ul>
+          <li>A piano checked in Melbourne and tuned before it leaves us</li>
+          <li>A stool with every rental</li>
+          <li>Faults from normal use fixed at our cost</li>
+          <li>A home tuning on 12-month rentals</li>
+          <li>Your own page, with your agreement, payments and delivery in one place</li>
+        </ul>
+      </div>
+    </div>
   </div>
-</div>
 </section>
 </main>
 
