@@ -219,7 +219,7 @@
       var wrap = table.closest('.rp-table-wrap') || table;
       wrap.hidden = true;
     });
-    sayInNotes('Every rental piano is out on rent or sold just now.', true);
+    sayInNotes('No rental piano is free to rent online just now.', true);
   }
 
   /* ---------- /piano-rental: the fleet ---------- */
@@ -250,12 +250,24 @@
       if (fleet.length) drawFleet(fleet, null);
     }, function () { /* neither door answered: the page as it is */ });
   }
-  /* offered, and every rental piano out or sold */
+  /* offered, and none free to rent online now: the pianos we rent from the stock feed, to ask about (still on their way
+     from Japan, say), else the words and the phone; never "out on rent or sold" of a piano still at sea */
   function fleetNoneFree() {
     if (!sayBox) return;
-    sayBox.textContent = 'Every rental piano is out on rent or sold just now. Call ';
-    sayBox.appendChild(phoneLink());
-    sayBox.appendChild(document.createTextNode(' to hear when the next one is free.'));
+    function say(words, after) {
+      sayBox.textContent = words + ' Call ';
+      sayBox.appendChild(phoneLink());
+      sayBox.appendChild(document.createTextNode(after));
+      sayBox.hidden = false;
+    }
+    office.pianos().then(function (list) { return list.filter(inFleet).map(fromStock); }, function () { return []; }).then(function (fleet) {
+      if (fleet.length && fleetBox) {
+        drawFleet(fleet, null);
+        say('None of these can be rented online just now.', ' to ask about the one you like.');
+      } else {
+        say('No rental piano is free to rent just now.', ' to hear when the next one is free.');
+      }
+    });
   }
 
   function planFor(v, months) {
