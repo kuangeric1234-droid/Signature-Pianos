@@ -70,11 +70,74 @@
     return p.plans.reduce(function (low, plan) { return low == null || plan.rent_cents < low ? plan.rent_cents : low; }, null);
   }
 
-  /* ---------- /piano-rental: what is ready to rent ---------- */
+  /* ---------- /piano-rental and its prices: what is free to rent now ----------
+     Pianos aren't static: one sold, held for a buyer or out on rent leaves the
+     office's offer at once, so the list and every rent-by-model table are drawn
+     from it. With the office off or rentals not offered, the page's own guide
+     stands with its phone number. */
   var liveBox = document.getElementById('rp-live');
-  if (liveBox && live) {
+  var modelTables = document.querySelectorAll('table[data-rp-models]');
+  var modelNotes = document.querySelectorAll('[data-rp-models-note]');
+  function sayInNotes(words, withPhone) {
+    modelNotes.forEach(function (note) {
+      note.textContent = words;
+      if (!withPhone) return;
+      var a = el('a', null, '0479 128 955');
+      a.href = 'tel:+61479128955';
+      note.appendChild(document.createTextNode(' Call '));
+      note.appendChild(a);
+      note.appendChild(document.createTextNode(' to hear when the next one is free.'));
+    });
+  }
+  /* a range as the guide says one: "1979 to 1986", or one value alone */
+  function span(low, high, say) { return low === high ? say(low) : say(low) + ' to ' + say(high); }
+  function drawModels(pianos) {
+    var byModel = {};
+    pianos.forEach(function (p) {
+      var name = pianoName(p);
+      var rent = lowestRent(p);
+      if (!name || rent == null) return;
+      var m = byModel[name] || (byModel[name] = { name: name, rents: [], years: [], heights: [] });
+      m.rents.push(rent);
+      if (p.year) m.years.push(p.year);
+      if (p.height_cm) m.heights.push(Math.round(p.height_cm));
+    });
+    var models = Object.keys(byModel).map(function (k) { return byModel[k]; });
+    models.sort(function (a, b) { return Math.min.apply(null, a.rents) - Math.min.apply(null, b.rents) || (a.name < b.name ? -1 : 1); });
+    var lowOf = function (xs) { return Math.min.apply(null, xs); };
+    var highOf = function (xs) { return Math.max.apply(null, xs); };
+    modelTables.forEach(function (table) {
+      var body = table.tBodies[0];
+      if (!body) return;
+      while (body.firstChild) body.removeChild(body.firstChild);
+      models.forEach(function (m) {
+        var tr = el('tr');
+        var th = el('th', null, m.name);
+        th.setAttribute('scope', 'row');
+        tr.appendChild(th);
+        tr.appendChild(el('td', null, m.heights.length ? span(lowOf(m.heights), highOf(m.heights), function (h) { return h; }) + ' cm' : ''));
+        tr.appendChild(el('td', null, m.years.length ? span(lowOf(m.years), highOf(m.years), String) : ''));
+        tr.appendChild(el('td', 'rp-num', span(lowOf(m.rents), highOf(m.rents), money)));
+        body.appendChild(tr);
+      });
+    });
+    sayInNotes(pianos.length === 1
+      ? 'GST is included. This is the one piano free to rent now, and it changes as pianos sell or go out on rent.'
+      : 'GST is included. These are the models free to rent now, ' + pianos.length + ' pianos in all, and they change as pianos sell or go out on rent.', false);
+  }
+  function noneFree() {
+    modelTables.forEach(function (table) {
+      var wrap = table.closest('.rp-table-wrap') || table;
+      wrap.hidden = true;
+    });
+    sayInNotes('Every rental piano is out on rent or sold just now.', true);
+  }
+  if (live && (liveBox || modelTables.length)) {
     office.rentalOffers().then(function (out) {
-      if (!out.offered || !out.pianos.length) return;
+      if (!out.offered) return;
+      if (!out.pianos.length) { noneFree(); return; }
+      drawModels(out.pianos);
+      if (!liveBox) return;
       var list = document.getElementById('rp-live-list');
       out.pianos.forEach(function (p) {
         var a = el('a', 'piano-card');
@@ -100,9 +163,7 @@
       var count = document.getElementById('rp-live-count');
       if (count) count.textContent = out.pianos.length + (out.pianos.length === 1 ? ' instrument' : ' instruments');
       liveBox.hidden = false;
-      var note = document.getElementById('rp-table-note');
-      if (note) note.textContent = 'The list above is what is ready to rent now. The table shows what each model rents for.';
-    }, function () { /* the office could not be read: the static prices and the phone number stand */ });
+    }, function () { /* the office could not be read: the page's own guide and the phone number stand */ });
   }
 
   /* ---------- /piano-rental/start ---------- */
