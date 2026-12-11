@@ -81,6 +81,16 @@ a { color: inherit; }
 .rp-option li span:last-child { color: var(--sp-ink); text-align: right; }
 .rp-option .rp-link { justify-self: start; align-self: start; }
 
+/* the pianos we rent: each model with its picture (E201) */
+.rp-models { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 40px; margin-top: 40px; }
+.rp-model-photo { margin: 0 0 22px; }
+.rp-model-photo img { display: block; width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover; border: 1px solid var(--border); }
+.rp-model h3 { margin: 0 0 12px; font-size: 30px; line-height: .9; color: var(--sp-ink); }
+.rp-model p { margin: 0 0 18px; color: var(--sp-ink-soft); }
+.rp-model ul { list-style: none; margin: 0; padding: 0; }
+.rp-model li { display: flex; justify-content: space-between; gap: 16px; padding: 10px 0; border-top: 1px solid var(--border); font-size: 15px; color: var(--sp-ink-soft); }
+.rp-model li span:last-child { color: var(--sp-ink); text-align: right; }
+
 /* tables: the piano page's specifications */
 .rp-table-wrap { overflow-x: auto; margin-top: 32px; -webkit-overflow-scrolling: touch; }
 .rp-table { width: 100%; min-width: 620px; border-collapse: collapse; font-size: 15px; }
@@ -188,6 +198,7 @@ a { color: inherit; }
   .cat-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 48px 20px; }
   .card-name { font-size: 26px; }
   .rp-options, .rp-options--two { grid-template-columns: minmax(0, 1fr); grid-template-rows: none; gap: 40px; }
+  .rp-models { grid-template-columns: minmax(0, 1fr); }
   .rp-option { display: block; grid-row: auto; }
   .rp-split { grid-template-columns: minmax(0, 1fr); gap: 32px; }
   .rp-steps { grid-template-columns: minmax(0, 1fr); gap: 20px; }
