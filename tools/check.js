@@ -59,6 +59,7 @@ const FIXTURE = [
   { ...base, slug: 'kawai-gl30-5678901', brand: 'Kawai', model: 'GL30', kind: 'Grand', height_cm: null, year: 2012, price_cents: null, deposit_cents: null, status: 'Sold', arriving: true, due_on: '2030-12-05', photos: [ph('e1', 1)] },
   // the first U3H's twin: the same model, year and price, only the serial differs
   { ...base, slug: 'yamaha-u3h-7654321', model: 'U3H', year: 1981, price_cents: 549000, deposit_cents: 54900, status: 'For sale', arriving: false, due_on: null, photos: [ph('f1')] },
+  { ...base, slug: 'yamaha-u10a-8765432', model: 'U10A', height_cm: 121, year: 1993, price_cents: 549000, deposit_cents: 54900, status: 'For sale', arriving: false, due_on: null, photos: [ph('g1')] },
 ].map(shape)
 const F = render.stock(FIXTURE)
 const pages = [
@@ -66,6 +67,8 @@ const pages = [
   ['collection', render.collection(F, '')],
   ...['uprights', 'grands', 'yamaha', 'kawai'].map((c) => ['collection/' + c, render.collection(F, c)]),
   ...FIXTURE.map((p) => ['piano/' + p.slug, render.piano(F, p)]),
+  ['model/yamaha-u1', render.u1(F)],
+  ['model/yamaha-u1, none for sale', render.u1(render.stock([]))],
   ['404', render.notFound(F)],
   ['404 static', render.notFound(render.stock([]))],
 ]
@@ -104,11 +107,20 @@ for (const [name, html] of pages) {
     const listable = p.status === 'For sale' && !!p.priceCents && p.photos.some((_, i) => !p.notes[i])
     const product = /"@type":"Product"/.test(html)
     if (product !== listable) errs.push(listable ? 'no Product for a piano Google could list' : 'a Product for a piano with no real photo, no price, or not for sale')
-    if (!/Read<\/span><\/span><\/span><span class="s"><span class="mk"><span>before you buy/.test(html) || !/href="\/blog\/[a-z0-9-]+"/.test(main)) errs.push('no guides from the Journal')
+    if (!/Read<\/span><\/span><\/span> <span class="s"><span class="mk"><span>before you buy/.test(html) || !/href="\/blog\/[a-z0-9-]+"/.test(main)) errs.push('no guides from the Journal')
     if (p.status === 'Sold' && /book-a-viewing|data-open-act/.test(main)) errs.push('a sold piano offers a visit')
     if ((p.status !== 'For sale' || p.arriving) && /data-form="visit"[^>]*data-piano-slug/.test(html)) errs.push('a visit to see a piano that is not in the showroom')
     if (p.notes.some(Boolean) && !html.includes('Illustration of this model. Real photos when it arrives.')) errs.push("an illustration without the office's words")
     if (p.defects && !html.includes(p.defects)) errs.push('the defects every buyer is told of are missing')
+  }
+  // a heading in two faces reads as words: "Yamaha pianos in Mount Waverley", never "pianosin"
+  if (/<\/span><\/span><\/span><span class="s">/.test(html)) errs.push('a heading whose two parts run together')
+  if (name === 'model/yamaha-u1') {
+    const main = strip((html.match(/<main[\s\S]*?<\/main>/) || [''])[0])
+    if (!/Two pre-loved Yamaha U1 uprights/.test(main)) errs.push('the U1s are miscounted')
+    if (!/from \$4,290 for a 1979 U1H to \$5,490 for a 1993 U10A/.test(main)) errs.push('the U1s\' prices are not the feed\'s')
+    if (/href="\/pianos\/yamaha-(u3h|ux3|yus5)/.test((html.match(/<ul class="kgrid">[\s\S]*?<\/ul>/) || [''])[0])) errs.push('a piano that is no U1 among the U1s')
+    if (!/<link rel="canonical" href="https:\/\/signaturepianos\.com\.au\/pianos\/yamaha-u1"/.test(html)) errs.push('the wrong canonical address')
   }
   if (errs.length) fail(`${name}: ${errs.join('; ')}`); else ok(`${name}: ${t.length}-character title, ${desc.length}-character description`)
 }

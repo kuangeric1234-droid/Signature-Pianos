@@ -47,6 +47,8 @@ module.exports = async (req, res) => {
       const slug = String(q.slug || '')
       // the collection's four pages share the address pattern
       if (CATS[slug]) return send(res, 200, render.collection(F, slug), { fresh: ok })
+      // the Yamaha U1's own page (no piano's slug is without its serial, so none can take it)
+      if (slug === 'yamaha-u1') return send(res, 200, render.u1(F), { fresh: ok })
       if (!feed.isSlug(slug)) return send(res, 404, render.notFound(F), { fresh: ok })
       if (!ok) return send(res, 503, render.unavailable(), { fresh: false })
       const p = F.ps.find((x) => x.slug === slug)

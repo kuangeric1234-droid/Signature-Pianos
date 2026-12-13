@@ -273,6 +273,11 @@ html.intro .ring { animation: fadeIn 1.2s linear both; animation-delay: calc(var
 .chead .grid { align-items: end; padding-bottom: clamp(20px, 2.4vw, 36px); }
 .chead h1 { grid-column: 1 / span 8; }
 .chead .first { grid-column: 9 / -1; font-size: 16px; color: var(--ink-soft); line-height: 1.6; padding-bottom: .6em; }
+/* one model's page (the Yamaha U1): a longer name, so a smaller heading */
+.chead.is-model h1 .d { font-size: clamp(40px, 6.6vw, 126px); }
+.chead.is-model h1 .s { font-size: clamp(40px, 6.4vw, 122px); }
+.specs.is-top { border-top: 0; margin-bottom: clamp(20px, 2.4vw, 36px); }
+.kgrid-note { font-size: 14px; color: var(--ink-soft); margin-top: 16px; max-width: calc(60em + 2 * var(--g)); }
 .chips { display: flex; gap: 8px; flex-wrap: wrap; padding: 18px var(--g); }
 .chip { display: inline-flex; gap: 8px; align-items: center; min-height: 40px; padding: 9px 16px 8px; border: 1px solid var(--rule-2); font-size: 12px; font-weight: 500; letter-spacing: .14em; text-transform: uppercase; transition: background-color .3s linear, color .3s linear, border-color .3s linear, translate .12s var(--press); }
 .chip b { font-weight: 400; color: var(--ink-soft); transition: color .3s linear; }
@@ -333,6 +338,14 @@ html.intro .ring { animation: fadeIn 1.2s linear both; animation-delay: calc(var
 .qa .h2 .d { font-size: clamp(46px, 5.6vw, 104px); } .qa .h2 .s { font-size: clamp(46px, 5vw, 92px); }
 .qa .ans { grid-column: 8 / -1; align-self: end; }
 .qa .ans p + p { margin-top: 14px; }
+.qa.is-wide .mtable, .qa.is-wide .mt-note { grid-column: 1 / -1; }
+.mtable { width: 100%; margin-top: clamp(28px, 3vw, 48px); border-collapse: collapse; text-align: left; }
+.mtable thead th { padding: 0 16px 10px 0; font-size: 12px; font-weight: 400; letter-spacing: .22em; text-transform: uppercase; color: var(--ink-soft); border-bottom: 1px solid var(--ink); }
+.mtable tbody th, .mtable td { padding: 16px 16px 16px 0; border-bottom: 1px solid var(--rule); vertical-align: baseline; color: var(--ink-soft); }
+.mtable tbody th { width: 14%; font-family: var(--f-display); font-weight: 500; font-stretch: 62.5%; font-variation-settings: 'wdth' 62.5; font-size: clamp(30px, 2.6vw, 44px); line-height: 1; color: var(--ink); }
+.mtable td:last-child { color: var(--ink); }
+.mtable .none { color: var(--ink-soft); }
+.mt-note { margin-top: 20px; }
 .reads { list-style: none; margin: 0; padding: 0; display: grid; gap: 12px; }
 .reads li { padding-bottom: 12px; border-bottom: 1px solid var(--rule); }
 .reads li:last-child { border-bottom: 0; padding-bottom: 0; }
@@ -433,6 +446,16 @@ html.intro .ring { animation: fadeIn 1.2s linear both; animation-delay: calc(var
   .qa { grid-template-columns: 1fr; row-gap: 20px; }
   .qa .h2, .qa .ans { grid-column: 1; }
   .qa .h2 .d { font-size: 13.5vw; } .qa .h2 .s { font-size: 12.5vw; }
+  .chead.is-model h1 .d { font-size: 15.5vw; text-wrap: balance; }
+  .chead.is-model h1 .s { font-size: 14vw; }
+  .mtable, .mtable tbody, .mtable tr, .mtable tbody th, .mtable td { display: block; width: auto; }
+  .mtable thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
+  .mtable tr { padding: 18px 0; border-bottom: 1px solid var(--rule); }
+  .mtable tr:first-child { border-top: 1px solid var(--ink); }
+  .mtable tbody th, .mtable td { padding: 0; border: 0; }
+  .mtable tbody th { font-size: 34px; margin-bottom: 8px; }
+  .mtable td { display: flex; justify-content: space-between; gap: 16px; padding: 5px 0; text-align: right; }
+  .mtable td::before { content: attr(data-l); flex: none; color: var(--ink-soft); }
   .journey { grid-template-columns: 1fr; gap: 0; }
   .journey li { padding: 0 0 18px 26px; }
   .journey li::before { left: 5px; right: auto; top: 12px; bottom: -6px; width: 1px; height: auto; }
