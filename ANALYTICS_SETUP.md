@@ -8,7 +8,7 @@ few GA4 settings. About 15 minutes.
 
 | Event | When | Parameters |
 |---|---|---|
-| `generate_lead` | the office keeps a form or starts a checkout | `form_type`: `guide`, `viewing`, `enquiry`, `reservation` or `rental`; `page_path` |
+| `generate_lead` | the office keeps a form or starts a checkout | `form_type`: `guide`, `viewing`, `enquiry`, `reservation` (a deposit), `buy_now` (the full price) or `rental`; `page_path` |
 | `phone_click` | a tap on any phone number | `link_text`, `page_path` |
 | `email_click` | a tap on any email address | `link_text`, `page_path` |
 

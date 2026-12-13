@@ -325,8 +325,16 @@ html.intro .ring { animation: fadeIn 1.2s linear both; animation-delay: calc(var
 .pp-act { display: grid; gap: 12px; margin-top: 22px; }
 .pp-act .btn { width: 100%; }
 .pp-fine { font-size: 13px; color: var(--ink-soft); line-height: 1.5; margin-top: 4px; }
+.pp-pair { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+.ways { border: 0; margin: 0; padding: 0; min-width: 0; display: grid; gap: 10px; }
+.ways legend { padding: 0; margin-bottom: 12px; color: var(--ink-soft); }
+.act-panel .ways + .pp-fine { margin: 0 0 6px; }
+.way { display: flex; gap: 12px; align-items: flex-start; padding: 14px 16px; background: var(--ivory); border: 1px solid var(--rule); font-size: 14px; line-height: 1.5; color: var(--ink-soft); cursor: pointer; }
+.way:has(input:checked) { border-color: var(--charcoal); }
+.way input { width: 18px; height: 18px; margin: 2px 0 0; flex: none; accent-color: var(--charcoal); }
+.way b { display: block; font-weight: 500; font-size: 16px; color: var(--ink); }
 .act-panel { display: none; margin-top: 16px; padding: 18px; background: var(--ivory-deep); }
-.act-panel.open { display: block; }
+.act-panel.open { display: grid; }
 .specs { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); border-top: 1px solid var(--ink); }
 .specs > div { padding: 18px var(--cg) 20px 0; border-bottom: 1px solid var(--rule); }
 .specs dt { font-size: 12px; letter-spacing: .22em; text-transform: uppercase; color: var(--ink-soft); }
@@ -344,6 +352,7 @@ html.intro .ring { animation: fadeIn 1.2s linear both; animation-delay: calc(var
 .mtable tbody th, .mtable td { padding: 16px 16px 16px 0; border-bottom: 1px solid var(--rule); vertical-align: baseline; color: var(--ink-soft); }
 .mtable tbody th { width: 14%; font-family: var(--f-display); font-weight: 500; font-stretch: 62.5%; font-variation-settings: 'wdth' 62.5; font-size: clamp(30px, 2.6vw, 44px); line-height: 1; color: var(--ink); }
 .mtable td:last-child { color: var(--ink); }
+.mtable.is-five td:nth-child(4) { max-width: 24em; }
 .mtable .none { color: var(--ink-soft); }
 .mt-note { margin-top: 20px; }
 .reads { list-style: none; margin: 0; padding: 0; display: grid; gap: 12px; }

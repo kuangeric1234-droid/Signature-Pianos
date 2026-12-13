@@ -339,15 +339,17 @@
       });
     });
     $$('[data-open-act]').forEach(function (b) {
-      b.addEventListener('click', function () { openPanel(b.getAttribute('data-open-act'), b.closest('.pbar')); });
+      b.addEventListener('click', function () { openPanel(b.getAttribute('data-open-act'), b.closest('.pbar'), b.getAttribute('data-pay')); });
     });
   }
-  function openPanel(which, fromBar) {
+  /** `pay`: the way to pay ticked as it opens (deposit or full), where the panel gives a choice */
+  function openPanel(which, fromBar, pay) {
     var panel = $('.act-panel[data-act="' + which + '"]'); if (!panel) return;
     $$('.act-panel.open').forEach(function (p) { if (p !== panel) p.classList.remove('open'); });
     panel.classList.add('open');
+    var way = pay && $('input[name=pay][value=' + pay + ']', panel); if (way) way.checked = true;
     if (innerWidth < 900 || fromBar) scrollToEl(panel);
-    var i = $('input:not([type=hidden]):not(.sp-hp)', panel); if (i) setTimeout(function () { i.focus({ preventScroll: true }); }, 350);
+    var i = $('input:not([type=hidden]):not([type=radio]):not(.sp-hp)', panel); if (i) setTimeout(function () { i.focus({ preventScroll: true }); }, 350);
     if (on()) gsap.fromTo(panel, { y: 14, opacity: 0 }, { y: 0, opacity: 1, duration: 0.6, ease: EASE });
     return panel;
   }
@@ -367,7 +369,7 @@
     function mark(input, bad) { var fl = input && input.closest('.field'); if (fl) fl.classList.toggle('is-invalid', !!bad); return !!bad; }
     function val(f, n) { var i = f.elements[n]; return i ? String(i.value || '').trim() : ''; }
     function done(f) {
-      $$('.field, .two, .consent, .check-box, button[type=submit], .fine', f).forEach(function (n) { n.hidden = true; });
+      $$('.field, .two, .ways, .pp-fine, .consent, .check-box, button[type=submit], .fine', f).forEach(function (n) { n.hidden = true; });
     }
 
     forms.forEach(function (f) {
@@ -416,9 +418,9 @@
         say(f, '');
         var slug = f.getAttribute('data-piano-slug') || undefined;
         var pianoName = f.getAttribute('data-piano-name') || '';
-        var sending;
+        var sending, pay = type === 'reserve' && val(f, 'pay') === 'full' ? 'full' : 'deposit';
         if (type === 'reserve') {
-          sending = O.checkout({ piano: slug, pay: 'deposit', name: name, email: email, phone: phone }, getCheck());
+          sending = O.checkout({ piano: slug, pay: pay, name: name, email: email, phone: phone }, getCheck());
         } else {
           var fields = { name: name, email: email, phone: phone, sp_check: O.honeypot(hp) };
           if (type === 'visit') {
@@ -455,6 +457,9 @@
           // a checkout the office won't take (the piano is being bought, or can't be bought online just now): ask
           // about it instead, with what they typed, so the office keeps them as interested in this piano
           if (type === 'reserve' && err && err.status === 409) {
+            // the office takes the deposit alone just now, and says so: that way ticked, ready to go again
+            var deposit = pay === 'full' && /with a deposit/i.test(err.message || '') && $('input[name=pay][value=deposit]', f);
+            if (deposit) { deposit.checked = true; return; }
             var q = openPanel('question');
             if (q) { ['name', 'email', 'phone'].forEach(function (k) { if (q.elements[k] && !q.elements[k].value) q.elements[k].value = val(f, k); }); }
           }

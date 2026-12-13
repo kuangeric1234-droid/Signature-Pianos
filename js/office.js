@@ -489,14 +489,15 @@
     } catch (e) { return false; }
   }
 
-  /** a checkout started for a piano: a deposit, the website's one way (S3.9). Its answer's
-      `pay` is kept only where it is the office's own pay page */
+  /** a checkout started for a piano: a deposit, or the full price where the office takes it
+      (Orders' "Full payment on the website"). Its answer's `pay` is kept only where it is the
+      office's own pay page */
   function checkout(fields, check) {
-    if (!isSlug(fields.piano) || fields.pay !== 'deposit') return Promise.reject(new Refused(0, null));
+    if (!isSlug(fields.piano) || (fields.pay !== 'deposit' && fields.pay !== 'full')) return Promise.reject(new Refused(0, null));
     var body = { piano: fields.piano, pay: fields.pay, name: (fields.name || '').trim(), email: (fields.email || '').trim() };
     if (fields.phone && fields.phone.trim()) body.phone = fields.phone.trim();
     return post('/public/m/orders/checkout', 'checkout', body, check).then(function (out) {
-      if (!out.duplicate) lead('reservation');
+      if (!out.duplicate) lead(fields.pay === 'full' ? 'buy_now' : 'reservation');
       if (!isPayLink(out.pay)) out.pay = null;
       return out;
     });

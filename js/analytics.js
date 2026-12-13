@@ -8,7 +8,7 @@
    Tag Manager's preview.
 
    The events, for the container's GA4 tags to send on:
-     generate_lead  { form_type: guide | viewing | enquiry | reservation | rental }
+     generate_lead  { form_type: guide | viewing | enquiry | reservation | buy_now | rental }
                     pushed by js/office.js when the office keeps a form or starts a checkout
      phone_click    a tap on any tel: link
      email_click    a tap on any mailto: link

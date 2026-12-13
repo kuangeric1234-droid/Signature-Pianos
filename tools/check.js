@@ -115,6 +115,21 @@ for (const [name, html] of pages) {
   }
   // a heading in two faces reads as words: "Yamaha pianos in Mount Waverley", never "pianosin"
   if (/<\/span><\/span><\/span><span class="s">/.test(html)) errs.push('a heading whose two parts run together')
+  // the Yamaha page answers what a buyer asks, with the feed's own prices
+  if (name === 'collection/yamaha') {
+    const main = strip((html.match(/<main[\s\S]*?<\/main>/) || [''])[0])
+    if (!/Ours run from \$4,290 for a 1979 U1H to \$14,890 for a 2008 YUS5/.test(main)) errs.push('the Yamahas\' prices are not the feed\'s')
+    if ((html.match(/<section class="qa/g) || []).length < 7) errs.push('its answers are missing')
+    if (!/href="\/pianos\/yamaha-u1"/.test(main.length ? html : '')) errs.push('no way to the U1\'s own page')
+  } else if (name.startsWith('collection') && /Which Yamaha/.test(html)) errs.push('the Yamaha answers on another page')
+  // a piano bought online: the deposit or the full price, each what the feed says, only where the office takes a deposit
+  if (name.startsWith('piano/')) {
+    const p = FIXTURE.find((x) => 'piano/' + x.slug === name)
+    const open = p.status === 'For sale' && !!p.priceCents && !!p.depositCents
+    const ways = (html.match(/<input type="radio" name="pay" value="(deposit|full)"/g) || []).length
+    if (ways !== (open ? 2 : 0)) errs.push(`${ways} ways to pay online`)
+    if (open && !strip(html).includes('The full $' + (p.priceCents / 100).toLocaleString('en-AU') + ' now')) errs.push('the full price online is not the piano\'s')
+  }
   if (name === 'model/yamaha-u1') {
     const main = strip((html.match(/<main[\s\S]*?<\/main>/) || [''])[0])
     if (!/Two pre-loved Yamaha U1 uprights/.test(main)) errs.push('the U1s are miscounted')
