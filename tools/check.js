@@ -128,11 +128,11 @@ for (const [name, html] of pages) {
     const open = p.status === 'For sale' && !!p.priceCents && !!p.depositCents
     const ways = (html.match(/<input type="radio" name="pay" value="(deposit|full)"/g) || []).length
     if (ways !== (open ? 2 : 0)) errs.push(`${ways} ways to pay online`)
-    if (open && !strip(html).includes('The full $' + (p.priceCents / 100).toLocaleString('en-AU') + ' now')) errs.push('the full price online is not the piano\'s')
-    // the refund rule is told at both ways to pay, before anyone pays, with the terms beside it
-    const told = strip((html.match(/<fieldset class="ways">[\s\S]*?<\/fieldset>/) || [''])[0])
-    const rule = p.arriving ? 'Deposit refundable until 14 days after it arrives in our showroom.' : 'Deposit refundable within 7 days.'
-    if (open && !(told.includes(rule) && told.includes('Not refunded for a change of mind.'))) errs.push('the refund rule is not told where they choose how to pay')
+    const cash = (c) => '$' + (c / 100).toLocaleString('en-AU')
+    const form = strip((html.match(/<form class="form act-panel" data-form="reserve"[\s\S]*?<\/form>/) || [''])[0])
+    if (open && !(form.includes(`Hold it for ${cash(p.depositCents)}`) && form.includes(`the other ${cash(p.priceCents - p.depositCents)} before delivery`) && form.includes(`Pay ${cash(p.priceCents)} and it is yours`))) errs.push('the amounts to pay online are not the piano\'s')
+    // the refund rules are on /terms alone (Eric, 13 Dec 2026): never in the panel, and the way to them always beside the payment
+    if (/refund/i.test(form)) errs.push('a refund rule in the panel')
     if (open && !/By paying you agree to our <a class="ul" href="\/terms">/.test(html)) errs.push('no way to the terms beside the payment')
   }
   if (name === 'model/yamaha-u1') {
