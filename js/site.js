@@ -435,7 +435,10 @@
           if (type === 'reserve') {
             done(f);
             if (out.duplicate && !out.pay) { say(f, 'Your checkout for this piano has started already. If its payment page didn’t open, call us on ' + PHONE + '.', true); return; }
-            say(f, out.said || '');
+            // the refund rule as this page told it, in place of the office's shorter words for the deposit
+            var said = String(out.said || '');
+            if (out.terms) said = said.replace(out.terms, '');
+            say(f, (said.trim() + ' ' + (pay === 'full' ? 'Not refunded for a change of mind.' : f.getAttribute('data-refund') || '')).trim());
             if (out.pay) {
               var go = document.createElement('a'); go.className = 'btn go'; go.href = out.pay;
               go.textContent = ('Pay ' + (O.money(out.amount_cents) || '') + ' now').replace('  ', ' ');

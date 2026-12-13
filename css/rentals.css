@@ -40,6 +40,7 @@ a { color: inherit; }
 .ins-hero-h1 { grid-column: 1 / span 8; margin: 0; font-family: var(--rp-display); font-size: clamp(56px, 7.6vw, 140px); line-height: .88; color: var(--sp-ink); text-wrap: balance; }
 .ins-hero-h1 em { display: block; margin-top: -.26em; padding-left: .5em; font-size: max(40px, .9em) !important; line-height: 1 !important; }
 .ins-hero-sub { grid-column: 9 / -1; margin: 0; padding-bottom: .5em; font-size: clamp(17px, 1.3vw, 20px); line-height: 1.6; color: var(--sp-ink-soft); max-width: 30em; }
+.ins-hero-sub a { text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: .22em; }
 .ins-hero-actions { grid-column: 9 / -1; display: flex; flex-wrap: wrap; align-items: center; justify-content: flex-start; gap: 12px 28px; margin-top: 24px; }
 
 /* the facts under the hero: a piano page's specs row */

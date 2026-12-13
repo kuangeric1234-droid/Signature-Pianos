@@ -139,6 +139,19 @@ html.spc-locked, html.spc-locked body { overflow: hidden; }
 @media (hover: hover) { .spc-cols li a:hover { color: var(--spc-ink); } }
 .spc-small { display: flex; justify-content: space-between; gap: 20px; flex-wrap: wrap; margin-top: 34px; padding-top: 18px; border-top: 1px solid var(--spc-rule); font-size: 12.5px; color: var(--spc-soft); }
 
+/* ---------- a small laptop: the menu keeps clear of the logo ---------- */
+.spc-nav { column-gap: 24px; }
+@media (min-width: 900px) and (max-width: 1360px) {
+  .spc nav.spc-navl { gap: clamp(10px, 1.25vw, 17px); }
+  .spc-navl > a, .spc-ddt { letter-spacing: .08em; gap: 4px; }
+}
+/* the number is in the strip above it too */
+@media (min-width: 900px) and (max-width: 1240px) { .spc-phone { display: none; } }
+@media (min-width: 900px) and (max-width: 1060px) {
+  .spc-navl > a, .spc-ddt { font-size: 11px; letter-spacing: .04em; }
+  .spc-navr .spc-btn { padding-inline: 16px; letter-spacing: .12em; }
+}
+
 /* ---------- phone ---------- */
 @media (max-width: 899px) {
   .spc-top { display: none; }

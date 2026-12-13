@@ -129,6 +129,11 @@ for (const [name, html] of pages) {
     const ways = (html.match(/<input type="radio" name="pay" value="(deposit|full)"/g) || []).length
     if (ways !== (open ? 2 : 0)) errs.push(`${ways} ways to pay online`)
     if (open && !strip(html).includes('The full $' + (p.priceCents / 100).toLocaleString('en-AU') + ' now')) errs.push('the full price online is not the piano\'s')
+    // the refund rule is told at both ways to pay, before anyone pays, with the terms beside it
+    const told = strip((html.match(/<fieldset class="ways">[\s\S]*?<\/fieldset>/) || [''])[0])
+    const rule = p.arriving ? 'Deposit refundable until 14 days after it arrives in our showroom.' : 'Deposit refundable within 7 days.'
+    if (open && !(told.includes(rule) && told.includes('Not refunded for a change of mind.'))) errs.push('the refund rule is not told where they choose how to pay')
+    if (open && !/By paying you agree to our <a class="ul" href="\/terms">/.test(html)) errs.push('no way to the terms beside the payment')
   }
   if (name === 'model/yamaha-u1') {
     const main = strip((html.match(/<main[\s\S]*?<\/main>/) || [''])[0])
@@ -143,6 +148,19 @@ for (const [name, html] of pages) {
   const twins = pages.filter(([n]) => n.startsWith('piano/')).map(([, h]) => [(h.match(/<title>([^<]*)<\/title>/) || [])[1], (h.match(/<meta name="description" content="([^"]*)"/) || [])[1]])
   const same = (k) => twins.length - new Set(twins.map((x) => x[k])).size
   if (same(0) || same(1)) fail(`pianos share ${same(0)} titles and ${same(1)} descriptions`); else ok(`${twins.length} pianos, each with its own title and description`)
+}
+
+/* 4b. the terms (Eric, 13 Dec 2026): a deposit's 7 days, or 14 from a piano's arrival; nothing for a change of mind once
+   paid in full; and the rights nobody can take away. "No refunds" by itself is against the ACL (ss 29(1)(m), 64) */
+{
+  const said = fs.readFileSync(path.join(ROOT, 'terms.html'), 'utf8').replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ')
+  const errs = []
+  for (const w of ['you have 14 days from then to change your mind', 'refundable within 7 days of paying it', 'we do not refund a change of mind', 'guarantees that cannot be excluded under the Australian Consumer Law. You are entitled to a replacement or refund for a major failure and compensation for any other reasonably foreseeable loss or damage.', 'If we cannot supply your piano, we refund everything you have paid for it.', 'we collect it at our cost']) {
+    if (!said.includes(w)) errs.push(`the page no longer says "${w.slice(0, 60)}"`)
+  }
+  const blanket = /\b(no|non|never)[- ]refund(s|able)?\b(?! (for|on|of) (a )?change)|\ball sales (are )?final\b/i
+  for (const [n, h] of [...pages, ['terms', said]]) if (blanket.test(h.replace(/<[^>]+>/g, ' '))) errs.push(`${n} says no refunds at all`)
+  if (errs.length) fail('terms: ' + errs.join('; ')); else ok('terms: the refund rule, and the rights beside it')
 }
 
 /* 5. no Mist blue in the new stylesheets */

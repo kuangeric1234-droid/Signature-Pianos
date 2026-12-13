@@ -21,7 +21,7 @@ const path = require('path')
 const { header, footer, FONT_PRELOADS, notFound, stock } = require('../lib/site/render')
 
 const PAGES = [
-  'about.html', 'checkout-success.html', 'privacy.html', 'serial-number-lookup.html',
+  'about.html', 'checkout-success.html', 'privacy.html', 'terms.html', 'serial-number-lookup.html',
   'services/book-a-viewing.html', 'services/delivery-warranty.html', 'services/tuning-servicing.html',
   'teacher.html', 'teachers-match.html', 'teachers.html',
   'piano-rental/index.html', 'piano-rental/prices.html', 'piano-rental/short-term.html',
