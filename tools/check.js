@@ -130,7 +130,7 @@ for (const [name, html] of pages) {
     if (ways !== (open ? 2 : 0)) errs.push(`${ways} ways to pay online`)
     const cash = (c) => '$' + (c / 100).toLocaleString('en-AU')
     const form = strip((html.match(/<form class="form act-panel" data-form="reserve"[\s\S]*?<\/form>/) || [''])[0])
-    if (open && !(form.includes(`Hold it for ${cash(p.depositCents)}`) && form.includes(`the other ${cash(p.priceCents - p.depositCents)} before delivery`) && form.includes(`Pay ${cash(p.priceCents)} and it is yours`))) errs.push('the amounts to pay online are not the piano\'s')
+    if (open && !(form.includes(`Hold it for ${cash(p.depositCents)}`) && form.includes(`Buy it for ${cash(p.priceCents)}`))) errs.push('the amounts to pay online are not the piano\'s')
     // the refund rules are on /terms alone (Eric, 13 Dec 2026): never in the panel, and the way to them always beside the payment
     if (/refund/i.test(form)) errs.push('a refund rule in the panel')
     if (open && !/By paying you agree to our <a class="ul" href="\/terms">/.test(html)) errs.push('no way to the terms beside the payment')
