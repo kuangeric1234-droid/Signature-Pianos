@@ -326,6 +326,10 @@ html.intro .ring { animation: fadeIn 1.2s linear both; animation-delay: calc(var
 .pp-act .btn { width: 100%; }
 .pp-fine { font-size: 13px; color: var(--ink-soft); line-height: 1.5; margin-top: 4px; }
 .pp-pair { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+/* what comes with it, beside the price */
+.pp-inc { list-style: none; margin: 6px 0 0; padding: 0; display: flex; flex-wrap: wrap; gap: 6px 22px; font-size: 14px; color: var(--ink); }
+.pp-inc li { display: inline-flex; align-items: center; gap: 8px; }
+.pp-inc .ic { width: 17px; height: 17px; flex: none; }
 .ways { border: 0; margin: 0; padding: 0; min-width: 0; display: grid; gap: 10px; }
 .ways legend { padding: 0; margin-bottom: 12px; color: var(--ink-soft); }
 .act-panel .ways + .pp-fine { margin: 0 0 6px; }
