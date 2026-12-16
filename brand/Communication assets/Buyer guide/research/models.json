@@ -1,0 +1,3070 @@
+[
+ {
+  "code": "U1H",
+  "group": "U1 line (121 cm)",
+  "priority": "A",
+  "years": "May 1972 - Sep 1980",
+  "serials": "about 1.40M to 3.20M (PS says 1.40-1.99M, 2.00-2.99M, 3.00-3.20M)",
+  "made_in": "Japan",
+  "height_cm": 121,
+  "width_cm": 150,
+  "depth_cm": 61,
+  "weight_kg": null,
+  "unique": [
+   {
+    "claim": "Longest-running U1 generation, about 8 years 4 months",
+    "plain_english": "Yamaha built it for eight years, longer than any other U1 letter. So there are many of them around, and condition varies.",
+    "source_url": "https://download.yamaha.com/files/tcm:39-1124093/",
+    "confidence": "confirmed"
+   },
+   {
+    "claim": "Early units came in black, Queensland walnut or sapele; black only from about serial 2,000,000",
+    "plain_english": "If it is not black, it is an early one. Later ones are black only.",
+    "source_url": "https://www.yamahapianoservice.co.jp/kaitori/piano/upright-piano-u.html",
+    "confidence": "confirmed"
+   },
+   {
+    "claim": "Three pedals",
+    "plain_english": "Three pedals. The middle one is normally the practice muffler (Yamaha says this is usual on uprights), so test it.",
+    "source_url": "https://www.yamahapianoservice.co.jp/kaitori/piano/upright-piano-u.html",
+    "confidence": "one source"
+   }
+  ],
+  "differs_from": [
+   {
+    "model": "U1G",
+    "how": "Same 121 cm size and the same colour choices in Yamaha Piano Service's table. No feature change is stated by any source.",
+    "source_url": "https://www.yamahapianoservice.co.jp/kaitori/piano/upright-piano-u.html"
+   },
+   {
+    "model": "U1M",
+    "how": "Same stated size. U1M followed in Sep 1980 with no confirmed feature change.",
+    "source_url": "https://download.yamaha.com/files/tcm:39-1124093/"
+   },
+   {
+    "model": "U3H",
+    "how": "Sibling: 10 cm taller (131 vs 121), about 4 cm wider (154 vs 150), 4 cm deeper (65 vs 61).",
+    "source_url": "https://www.pianoplaza.co.jp/products/yamaha-u3m/"
+   }
+  ],
+  "upgraded": [
+   {
+    "part": "case",
+    "what_changed": "Black only from about serial 2,000,000; earlier U1H units also came in Queensland walnut or sapele",
+    "from_model": "U1H early serials",
+    "source_url": "https://www.yamahapianoservice.co.jp/kaitori/piano/upright-piano-u.html",
+    "confidence": "confirmed"
+   }
+  ],
+  "recognise_by": "121 cm tall, 150 cm wide. Serial between 1.40 and 3.20 million (stamped on the iron frame). Black cabinet on anything past serial 2.0 million.",
+  "suits": "A smaller room or a first piano. 121 cm is the compact U1 size; check condition, since it is at least 46 years old.",
+  "not_verified": [
+   "Action: no source I opened says the action changed from the U1G. Do not claim an action upgrade.",
+   "Weight: research file gives about 217 kg from one dealer aggregator; not confirmed.",
+   "Hammers: whether the U1H has underfelt. The 1980 U3H has single white felt in the treble (MPC), so do not assume.",
+   "Number of back posts: no U1H source. A UK dealer says 1970s U1s had four (Chamberlain), but that is not per model.",
+   "Soundboard material.",
+   "Whether every U1H has a muffler on the middle pedal; Yamaha Piano Service only says three pedals from the U1E. Factory town (Hamamatsu or Kakegawa) is not confirmed per model; Yamaha USA says U series came from Kakegawa, a UK dealer says Hamamatsu."
+  ]
+ },
+ {
+  "code": "U1M",
+  "group": "U1 line (121 cm)",
+  "priority": "A",
+  "years": "Sep 1980 - Dec 1982",
+  "serials": "about 3.20M to 3.65M",
+  "made_in": "Japan",
+  "height_cm": 121,
+  "width_cm": 150,
+  "depth_cm": 61,
+  "weight_kg": null,
+  "unique": [
+   {
+    "claim": "Short generation: 27 months",
+    "plain_english": "Made for just over two years, so fewer were built than U1H or U1A.",
+    "source_url": "https://download.yamaha.com/files/tcm:39-1124093/",
+    "confidence": "confirmed"
+   },
+   {
+    "claim": "Black only",
+    "plain_english": "Yamaha Piano Service lists the U1M in black only.",
+    "source_url": "https://www.yamahapianoservice.co.jp/kaitori/piano/upright-piano-u.html",
+    "confidence": "confirmed"
+   }
+  ],
+  "differs_from": [
+   {
+    "model": "U1H",
+    "how": "Same stated size. Yamaha's list shows a higher list price (about 410,000 yen against 230,000 yen) but no source says what changed.",
+    "source_url": "https://download.yamaha.com/files/tcm:39-1124093/"
+   },
+   {
+    "model": "U1A",
+    "how": "Same stated size. No confirmed feature change.",
+    "source_url": "https://download.yamaha.com/files/tcm:39-1124093/"
+   }
+  ],
+  "upgraded": [],
+  "recognise_by": "121 cm tall; serial 3.20 to 3.65 million. Nothing visible separates it from the U1H or U1A except the serial.",
+  "suits": "Same job as any 121 cm U1: a first piano or smaller room. Nothing sourced makes it better or worse than its neighbours.",
+  "not_verified": [
+   "Action: no source I opened says the action changed from the U1H. Do not claim an action upgrade.",
+   "One dealer aggregator says underfelt hammers bass to upper-middle; unconfirmed, and that site has known errors.",
+   "Weight (research file: about 217 kg, one dealer).",
+   "Back posts, soundboard. Factory town (Hamamatsu or Kakegawa) is not confirmed per model; Yamaha USA says U series came from Kakegawa, a UK dealer says Hamamatsu."
+  ]
+ },
+ {
+  "code": "U1A",
+  "group": "U1 line (121 cm)",
+  "priority": "A",
+  "years": "Dec 1982 - Mar 1987",
+  "serials": "about 3.65M to 4.43M",
+  "made_in": "Japan",
+  "height_cm": 121,
+  "width_cm": 150,
+  "depth_cm": 61,
+  "weight_kg": null,
+  "unique": [
+   {
+    "claim": "Yamaha's own refurbished-piano page calls it a long-seller among its uprights",
+    "plain_english": "Yamaha itself describes it as a long-seller.",
+    "source_url": "https://www.piano-hanbai.com/lineup/",
+    "confidence": "confirmed"
+   },
+   {
+    "claim": "Black only; 4.4 years",
+    "plain_english": "Black cabinet only in Yamaha Piano Service's table.",
+    "source_url": "https://www.yamahapianoservice.co.jp/kaitori/piano/upright-piano-u.html",
+    "confidence": "confirmed"
+   }
+  ],
+  "differs_from": [
+   {
+    "model": "U1M",
+    "how": "Same stated size; no confirmed feature change.",
+    "source_url": "https://download.yamaha.com/files/tcm:39-1124093/"
+   },
+   {
+    "model": "U10Bl",
+    "how": "Next generation, renamed with the 10 numbering in Apr 1987. The U10WnC (same generation) is stated by Yamaha's refurbished-piano page to have all-underfelt hammers; no source says the U1A does.",
+    "source_url": "https://www.piano-hanbai.com/lineup/"
+   }
+  ],
+  "upgraded": [],
+  "recognise_by": "121 cm tall; serial 3.65 to 4.43 million; model name U1A on the frame.",
+  "suits": "A first piano or smaller room. The U1A is one of the most common 121 cm Yamahas.",
+  "not_verified": [
+   "Action: no source I opened says the action changed from the U1M. Do not claim an action upgrade.",
+   "Underfelt on the hammers: not stated for U1A.",
+   "Weight (research: about 218 kg, one dealer).",
+   "Back posts, soundboard. Factory town (Hamamatsu or Kakegawa) is not confirmed per model; Yamaha USA says U series came from Kakegawa, a UK dealer says Hamamatsu."
+  ]
+ },
+ {
+  "code": "U10BL",
+  "group": "U10 line (121 cm)",
+  "priority": "A",
+  "years": "Apr 1987 - Sep 1989",
+  "serials": "about 4.43M to 4.80M",
+  "made_in": "Japan",
+  "height_cm": 121,
+  "width_cm": 150,
+  "depth_cm": 61,
+  "weight_kg": null,
+  "unique": [
+   {
+    "claim": "New naming: 10 for the 121 cm model, Bl for black",
+    "plain_english": "BL means black. The same generation also came in walnut (U10Wn), teak (U10Tk) and Chippendale-cabinet versions (U10WnC, U10BiC).",
+    "source_url": "https://www.yamahapianoservice.co.jp/kaitori/piano/upright-piano-u.html",
+    "confidence": "confirmed"
+   },
+   {
+    "claim": "Sibling U10WnC has all-underfelt hammers per Yamaha's refurbished-piano page",
+    "plain_english": "The walnut Chippendale version of this generation is said to have underfelt hammers. That points to the same hammers across the U10 generation, but no source says it for the U10Bl itself.",
+    "source_url": "https://www.piano-hanbai.com/lineup/",
+    "confidence": "one source"
+   }
+  ],
+  "differs_from": [
+   {
+    "model": "U1A",
+    "how": "Renamed. Same stated size. No confirmed feature change.",
+    "source_url": "https://download.yamaha.com/files/tcm:39-1124093/"
+   },
+   {
+    "model": "U10A",
+    "how": "Next generation (Oct 1989). Yamaha's list shows the black model only changing letter; woodgrain siblings later renamed W1AWn and W1ABiC.",
+    "source_url": "https://download.yamaha.com/files/tcm:39-1124093/"
+   }
+  ],
+  "upgraded": [
+   {
+    "part": "hammers",
+    "what_changed": "Underfelt hammers stated for the U10WnC of this generation; the U1A page says nothing",
+    "from_model": "U1A",
+    "source_url": "https://www.piano-hanbai.com/lineup/",
+    "confidence": "one source"
+   }
+  ],
+  "recognise_by": "121 cm tall; serial 4.43 to 4.80 million; model name U10Bl.",
+  "suits": "A first piano or smaller room, from the late 1980s.",
+  "not_verified": [
+   "Action: no source I opened says the action changed from the U1A. Do not claim an action upgrade.",
+   "Underfelt on the black U10Bl itself.",
+   "Weight (research: about 210 kg, one dealer).",
+   "Factory town (Hamamatsu or Kakegawa) is not confirmed per model; Yamaha USA says U series came from Kakegawa, a UK dealer says Hamamatsu."
+  ]
+ },
+ {
+  "code": "U10A",
+  "group": "U10 line (121 cm)",
+  "priority": "A",
+  "years": "Oct 1989 - Mar 1994",
+  "serials": "about 4.80M to 5.30M",
+  "made_in": "Japan",
+  "height_cm": 121,
+  "width_cm": 150,
+  "depth_cm": 61,
+  "weight_kg": null,
+  "unique": [
+   {
+    "claim": "Yamaha's refurbished-piano page calls it a 121 cm 'standard model' with a rich, moist tone",
+    "plain_english": "Yamaha describes it as its standard 121 cm piano of the time.",
+    "source_url": "https://www.piano-hanbai.com/lineup/",
+    "confidence": "confirmed"
+   },
+   {
+    "claim": "Woodgrain versions were W1AWn and W1ABiC",
+    "plain_english": "If you see W1AWn or W1ABiC, that is the woodgrain equivalent.",
+    "source_url": "https://download.yamaha.com/files/tcm:39-1124093/",
+    "confidence": "confirmed"
+   }
+  ],
+  "differs_from": [
+   {
+    "model": "U10Bl",
+    "how": "Same stated size. No confirmed feature change.",
+    "source_url": "https://download.yamaha.com/files/tcm:39-1124093/"
+   },
+   {
+    "model": "U100",
+    "how": "Next generation (Mar 1994), the last 121 cm U for Japan.",
+    "source_url": "https://download.yamaha.com/files/tcm:39-1124093/"
+   }
+  ],
+  "upgraded": [],
+  "recognise_by": "121 cm tall; serial 4.80 to 5.30 million.",
+  "suits": "A first piano or smaller room, from 1989 to 1994.",
+  "not_verified": [
+   "Action: no source I opened says the action changed from the U10Bl. Do not claim an action upgrade.",
+   "Underfelt hammers: not stated for the black U10A.",
+   "Weight (research: about 210 kg, one dealer).",
+   "Factory town (Hamamatsu or Kakegawa) is not confirmed per model; Yamaha USA says U series came from Kakegawa, a UK dealer says Hamamatsu."
+  ]
+ },
+ {
+  "code": "U3H",
+  "group": "U3 line (131 cm)",
+  "priority": "A",
+  "years": "Apr 1972 - Sep 1980",
+  "serials": "about 1.40M to 3.20M",
+  "made_in": "Japan",
+  "height_cm": 131,
+  "width_cm": 154,
+  "depth_cm": 65,
+  "weight_kg": 248,
+  "unique": [
+   {
+    "claim": "Four back posts (counting both end posts), against five on the current YU33",
+    "plain_english": "A 1980 U3H has four posts across the back. Today's YU33 has five. A UK dealer also says 1970s U1/U3 had four.",
+    "source_url": "https://mpc-web.jp/gctoyama/pianocloud/2021/04/09/yu33-1/",
+    "confidence": "confirmed"
+   },
+   {
+    "claim": "Treble hammers are a single white felt, not underfelted",
+    "plain_english": "On a 1980 U3H the top-end hammers have no hard under-layer. Underfelt came later (U30Bl, 1987, per the same shop).",
+    "source_url": "https://mpc-web.jp/gctoyama/pianocloud/2021/04/09/yu33-1/",
+    "confidence": "confirmed"
+   },
+   {
+    "claim": "Black tuning pins",
+    "plain_english": "Pins are blackened steel, not the nickel finish used since.",
+    "source_url": "https://mpc-web.jp/gctoyama/pianocloud/2021/04/09/yu33-1/",
+    "confidence": "one source"
+   },
+   {
+    "claim": "Longest-running U3: 8 years 5 months",
+    "plain_english": "Built for eight years, so many are around.",
+    "source_url": "https://download.yamaha.com/files/tcm:39-1124093/",
+    "confidence": "confirmed"
+   }
+  ],
+  "differs_from": [
+   {
+    "model": "U3G",
+    "how": "Same stated size. No feature change is stated by any source.",
+    "source_url": "https://download.yamaha.com/files/tcm:39-1124093/"
+   },
+   {
+    "model": "U3M",
+    "how": "Next generation; Yamaha's refurbished-piano page says U3M has its own dedicated hammers.",
+    "source_url": "https://www.piano-hanbai.com/lineup/"
+   },
+   {
+    "model": "U1H",
+    "how": "Sibling: 10 cm taller, wider and deeper; longer bass strings and a bigger soundboard (a Japanese dealer's explanation).",
+    "source_url": "https://mpc-web.jp/gctoyama/pianocloud/2024/06/18/yamaha-piano-history/"
+   }
+  ],
+  "upgraded": [],
+  "recognise_by": "131 cm tall, 154 cm wide; serial 1.40 to 3.20 million; black tuning pins; four back posts seen from behind.",
+  "suits": "A student or adult who wants 131 cm string length and soundboard. Many are over 45 years old, so condition matters most.",
+  "not_verified": [
+   "Action: no source I opened says the action changed from the U3G. Do not claim an action upgrade.",
+   "Weight 248 kg: research file lists three dealers; not re-opened.",
+   "Soundboard material.",
+   "Middle pedal function (Yamaha Piano Service says three pedals only). Factory town (Hamamatsu or Kakegawa) is not confirmed per model; Yamaha USA says U series came from Kakegawa, a UK dealer says Hamamatsu."
+  ]
+ },
+ {
+  "code": "U3M",
+  "group": "U3 line (131 cm)",
+  "priority": "A",
+  "years": "Sep 1980 - Dec 1982",
+  "serials": "about 3.20M to 3.65M",
+  "made_in": "Japan",
+  "height_cm": 131,
+  "width_cm": 154,
+  "depth_cm": 65,
+  "weight_kg": null,
+  "unique": [
+   {
+    "claim": "Yamaha's refurbished-piano page: it uses dedicated hammers",
+    "plain_english": "Yamaha says this generation has hammers made specially for it.",
+    "source_url": "https://www.piano-hanbai.com/lineup/",
+    "confidence": "confirmed"
+   },
+   {
+    "claim": "27-month generation",
+    "plain_english": "Made for just over two years.",
+    "source_url": "https://download.yamaha.com/files/tcm:39-1124093/",
+    "confidence": "confirmed"
+   }
+  ],
+  "differs_from": [
+   {
+    "model": "U3H",
+    "how": "Yamaha says the U3M has dedicated hammers. How far the underfelt goes is not confirmed: a dealer aggregator with known errors says all-underfelt, but a 1980 U3H has none in the treble and a 1987 U30Bl has all.",
+    "source_url": "https://www.piano-hanbai.com/lineup/"
+   },
+   {
+    "model": "U3A",
+    "how": "Next generation (Dec 1982). Same stated size.",
+    "source_url": "https://download.yamaha.com/files/tcm:39-1124093/"
+   }
+  ],
+  "upgraded": [
+   {
+    "part": "hammers",
+    "what_changed": "Dedicated hammers (Yamaha's wording)",
+    "from_model": "U3H",
+    "source_url": "https://www.piano-hanbai.com/lineup/",
+    "confidence": "one source"
+   }
+  ],
+  "recognise_by": "131 cm tall, 154 cm wide; serial 3.20 to 3.65 million.",
+  "suits": "Same as other 131 cm U3s: a student working through the grades. Ask what hammers it has now.",
+  "not_verified": [
+   "Action: no source I opened says the action changed from the U3H. Do not claim an action upgrade.",
+   "Whether the hammers are fully underfelted.",
+   "Weight (research: about 240 kg, one dealer).",
+   "Factory town (Hamamatsu or Kakegawa) is not confirmed per model; Yamaha USA says U series came from Kakegawa, a UK dealer says Hamamatsu."
+  ]
+ },
+ {
+  "code": "U3A",
+  "group": "U3 line (131 cm)",
+  "priority": "A",
+  "years": "Dec 1982 - Feb 1987",
+  "serials": "about 3.65M to 4.43M",
+  "made_in": "Japan",
+  "height_cm": 131,
+  "width_cm": 154,
+  "depth_cm": 65,
+  "weight_kg": 242,
+  "unique": [
+   {
+    "claim": "Yamaha's refurbished-piano page: popular for its full tone among past uprights",
+    "plain_english": "Yamaha's own page singles it out as a popular U3 for its rich tone. That is a sales line, not a spec.",
+    "source_url": "https://www.piano-hanbai.com/lineup/",
+    "confidence": "one source"
+   }
+  ],
+  "differs_from": [
+   {
+    "model": "U3M",
+    "how": "Same stated size. No confirmed feature change.",
+    "source_url": "https://download.yamaha.com/files/tcm:39-1124093/"
+   },
+   {
+    "model": "U30Bl",
+    "how": "Next generation (Apr 1987). The U30Bl is slightly narrower (153 cm) and has all-underfelt hammers (1987 example, MPC).",
+    "source_url": "https://mpc-web.jp/gctoyama/pianocloud/2024/06/18/yamaha-piano-history/"
+   }
+  ],
+  "upgraded": [],
+  "recognise_by": "131 cm tall, 154 cm wide; serial 3.65 to 4.43 million; model name U3A (not the 1950s U3A).",
+  "suits": "A student or adult wanting 131 cm in a mid-1980s piano.",
+  "not_verified": [
+   "Action: no source I opened says the action changed from the U3M. Do not claim an action upgrade.",
+   "Underfelt on the hammers (research: one dealer says 'select' all-underfelt hammers).",
+   "Weight 242 kg: research file, two dealers, not re-opened.",
+   "Factory town (Hamamatsu or Kakegawa) is not confirmed per model; Yamaha USA says U series came from Kakegawa, a UK dealer says Hamamatsu."
+  ]
+ },
+ {
+  "code": "U30A",
+  "group": "U30 line (131 cm)",
+  "priority": "A",
+  "years": "Oct 1989 - Mar 1994",
+  "serials": "about 4.75M to 5.30M",
+  "made_in": "Japan",
+  "height_cm": 131,
+  "width_cm": 153,
+  "depth_cm": 65,
+  "weight_kg": null,
+  "unique": [
+   {
+    "claim": "All 88 hammers have underfelt",
+    "plain_english": "Every hammer has a hard under-layer of felt beneath the outer felt. A shop photographs the orange inner layer on each one.",
+    "source_url": "https://mpc-web.jp/gctoyama/pianocloud/2024/06/18/yamaha-piano-history/",
+    "confidence": "confirmed"
+   },
+   {
+    "claim": "Decorated upper front panel",
+    "plain_english": "There is ornament at the top of the front panel, which makes a 131 cm piano look less heavy.",
+    "source_url": "https://mpc-web.jp/gctoyama/pianocloud/2024/06/18/yamaha-piano-history/",
+    "confidence": "one source"
+   },
+   {
+    "claim": "Factory Silent version U30AS, Oct 1993 onward",
+    "plain_english": "A Silent version was made at the end of the run.",
+    "source_url": "https://www.yamahapianoservice.co.jp/kaitori/piano/upright-piano-u.html",
+    "confidence": "confirmed"
+   }
+  ],
+  "differs_from": [
+   {
+    "model": "U30Bl",
+    "how": "Same stated size. The U30A is the generation with all 88 hammers underfelted (the U30Bl 1987 example also has all-underfelt per MPC).",
+    "source_url": "https://mpc-web.jp/gctoyama/pianocloud/2021/04/09/yu33-1/"
+   },
+   {
+    "model": "U300",
+    "how": "U300 looks almost the same from outside; its music desk is slightly larger.",
+    "source_url": "https://mpc-web.jp/gctoyama/pianocloud/2024/06/18/yamaha-piano-history/"
+   },
+   {
+    "model": "U3A",
+    "how": "Narrower by about 1 cm (153 vs 154) per Piano Plaza listings; underfelt on all hammers.",
+    "source_url": "https://www.pianoplaza.co.jp/products/yamaha-u30a/"
+   }
+  ],
+  "upgraded": [],
+  "recognise_by": "131 cm tall, 153 cm wide; serial 4.75 to 5.30 million; ornamented upper front panel.",
+  "suits": "A student working through the grades, or an adult returner who wants 131 cm and modern hammers.",
+  "not_verified": [
+   "Action: no source I opened says the action changed from the U30Bl. Do not claim an action upgrade.",
+   "Depth: Piano Plaza lists 64 cm; the research file 64-65 cm.",
+   "Weight (research: about 235 kg, one dealer).",
+   "Back posts count.",
+   "Factory town (Hamamatsu or Kakegawa) is not confirmed per model; Yamaha USA says U series came from Kakegawa, a UK dealer says Hamamatsu."
+  ]
+ },
+ {
+  "code": "U300",
+  "group": "U300 line (131 cm)",
+  "priority": "A",
+  "years": "Mar 1994 - Aug 1997",
+  "serials": "about 5.32M to 5.55M",
+  "made_in": "Japan",
+  "height_cm": 131,
+  "width_cm": 153,
+  "depth_cm": 65,
+  "weight_kg": 241,
+  "unique": [
+   {
+    "claim": "Music desk slightly larger than the U30A's",
+    "plain_english": "The only visible change from the U30A: a slightly bigger music desk.",
+    "source_url": "https://mpc-web.jp/gctoyama/pianocloud/2024/06/18/yamaha-piano-history/",
+    "confidence": "confirmed"
+   },
+   {
+    "claim": "Last 131 cm U for Japan",
+    "plain_english": "After August 1997 Yamaha's Japanese uprights were renamed YU.",
+    "source_url": "https://download.yamaha.com/files/tcm:39-1124093/",
+    "confidence": "confirmed"
+   },
+   {
+    "claim": "All hammers underfelted",
+    "plain_english": "The U30A before it already had underfelt on all 88.",
+    "source_url": "https://mpc-web.jp/gctoyama/pianocloud/2024/06/18/yamaha-piano-history/",
+    "confidence": "one source"
+   }
+  ],
+  "differs_from": [
+   {
+    "model": "U30A",
+    "how": "Looks almost identical. The shop that compared them found only the larger music desk.",
+    "source_url": "https://mpc-web.jp/gctoyama/pianocloud/2024/06/18/yamaha-piano-history/"
+   },
+   {
+    "model": "YU3",
+    "how": "The next model (Sep 1997). The YU3 adds a slow-closing fallboard.",
+    "source_url": "https://mpc-web.jp/gctoyama/pianocloud/2024/06/18/yamaha-piano-history/"
+   }
+  ],
+  "upgraded": [
+   {
+    "part": "case",
+    "what_changed": "Slightly larger music desk",
+    "from_model": "U30A",
+    "source_url": "https://mpc-web.jp/gctoyama/pianocloud/2024/06/18/yamaha-piano-history/",
+    "confidence": "confirmed"
+   }
+  ],
+  "recognise_by": "131 cm tall, 153 cm wide; serial 5.32 to 5.55 million; music desk a touch bigger than U30A.",
+  "suits": "A student working through the grades; the most recent U-letter 131 cm.",
+  "not_verified": [
+   "Action: no source I opened says the action changed from the U30A. Do not claim an action upgrade.",
+   "Weight 241 kg: research file, two dealers, not re-opened.",
+   "Pedal function.",
+   "Factory town (Hamamatsu or Kakegawa) is not confirmed per model; Yamaha USA says U series came from Kakegawa, a UK dealer says Hamamatsu."
+  ]
+ },
+ {
+  "code": "UX1",
+  "group": "UX line (121 cm, X back post)",
+  "priority": "A",
+  "years": "Dec 1982 - Mar 1988",
+  "serials": "about 3.65M to 4.55M",
+  "made_in": "Japan",
+  "height_cm": 121,
+  "width_cm": 150,
+  "depth_cm": 61,
+  "weight_kg": 219,
+  "unique": [
+   {
+    "claim": "X-type back post",
+    "plain_english": "The timber posts behind the soundboard cross in an X instead of running straight. A Japanese dealer says this lets the back carry the string tension (about 20 tonnes in total) better.",
+    "source_url": "https://www.shimamura.co.jp/shop/yachiyo/product/20170701/15",
+    "confidence": "confirmed"
+   },
+   {
+    "claim": "Tone escape: slits either side of the upper front panel",
+    "plain_english": "Sound can leave through slits in the front panel, straight towards the player.",
+    "source_url": "https://www.shinwa-piano.jp/sell/product/YAMAHA-UX-1-7/",
+    "confidence": "confirmed"
+   },
+   {
+    "claim": "All hammers underfelted",
+    "plain_english": "Every hammer has a hard under-layer.",
+    "source_url": "https://www.shinwa-piano.jp/sell/product/YAMAHA-UX-1-7/",
+    "confidence": "confirmed"
+   },
+   {
+    "claim": "Weight 219 kg",
+    "plain_english": "Heavier than a U1A (research: about 218 kg) by little; the X frame adds little weight at this size.",
+    "source_url": "https://www.shinwa-piano.jp/sell/product/YAMAHA-UX-1-7/",
+    "confidence": "confirmed"
+   }
+  ],
+  "differs_from": [
+   {
+    "model": "YUS (1980s)",
+    "how": "The first 121 cm X model before it (Sep 1980 - Dec 1982).",
+    "source_url": "https://www.shimamura.co.jp/shop/shinurayasu/product/20170204/384"
+   },
+   {
+    "model": "U1A",
+    "how": "Same years and same 121 cm size. The UX1 adds the X back post, tone escape slits and, per Shinwa, all-underfelt hammers.",
+    "source_url": "https://www.shinwa-piano.jp/sell/product/YAMAHA-UX-1-7/"
+   },
+   {
+    "model": "UX10Bl",
+    "how": "Next generation (Apr 1988); the UX10Bl is listed with a similar all-underfelt specification.",
+    "source_url": "https://www.shimamura.co.jp/shop/yachiyo/product/20170701/15"
+   }
+  ],
+  "upgraded": [
+   {
+    "part": "frame",
+    "what_changed": "X-type back post",
+    "from_model": "U1A (same years)",
+    "source_url": "https://www.pianoplaza.co.jp/products/yamaha-ux1/",
+    "confidence": "confirmed"
+   },
+   {
+    "part": "case",
+    "what_changed": "Slit tone escape in upper front panel",
+    "from_model": "U1A (same years)",
+    "source_url": "https://www.shinwa-piano.jp/sell/product/YAMAHA-UX-1-7/",
+    "confidence": "confirmed"
+   }
+  ],
+  "recognise_by": "121 cm tall; slits cut either side of the upper front panel; X-shaped back posts seen from behind.",
+  "suits": "A student or adult who wants the higher grade in a 121 cm size.",
+  "not_verified": [
+   "Action: no source I opened says the action changed from the YUS (1980s) or U1A. Do not claim an action upgrade.",
+   "Whether the YUS (1980s) has an X back post (Shimamura groups it with the UX1 line, but does not say).",
+   "Pedal function (Piano Plaza and Yamaha Piano Service: three pedals).",
+   "Factory town (Hamamatsu or Kakegawa) is not confirmed per model; Yamaha USA says U series came from Kakegawa, a UK dealer says Hamamatsu."
+  ]
+ },
+ {
+  "code": "UX3",
+  "group": "UX line (131 cm, X back post)",
+  "priority": "A",
+  "years": "Dec 1982 - Mar 1988",
+  "serials": "about 3.65M to 4.55M",
+  "made_in": "Japan",
+  "height_cm": 131,
+  "width_cm": 154,
+  "depth_cm": 65,
+  "weight_kg": null,
+  "unique": [
+   {
+    "claim": "X-type back post",
+    "plain_english": "Back posts cross in an X.",
+    "source_url": "https://mpc-web.jp/gcfukui/pianocloud/2023/09/24/ux3-ux5/",
+    "confidence": "confirmed"
+   },
+   {
+    "claim": "Tone escape: a gap in the upper front panel",
+    "plain_english": "Sound passes through slits in the upper front panel straight to the player.",
+    "source_url": "https://mpc-web.jp/gcfukui/pianocloud/2023/09/24/ux3-ux5/",
+    "confidence": "confirmed"
+   },
+   {
+    "claim": "All-underfelt hammers on later units only",
+    "plain_english": "Shimamura lists the UX3 as all-underfelt only in its later production. Early ones may not be.",
+    "source_url": "https://www.shimamura.co.jp/shop/yachiyo/product/20170701/15",
+    "confidence": "one source"
+   }
+  ],
+  "differs_from": [
+   {
+    "model": "YUX",
+    "how": "Predecessor (Sep 1980 - Dec 1982). Yamaha Piano Service groups both in the same 131 cm X line.",
+    "source_url": "https://www.shimamura.co.jp/shop/shinurayasu/product/20170204/384"
+   },
+   {
+    "model": "UX30Bl",
+    "how": "Next generation. The UX30Bl adds the large grand-style music desk.",
+    "source_url": "https://www.shimamura.co.jp/shop/yachiyo/product/20170701/15"
+   },
+   {
+    "model": "UX5",
+    "how": "Same height and years. The UX5 adds agraffes, aliquot, grand-style desk and a sostenuto pedal; the UX3 does not.",
+    "source_url": "https://www.shimamura.co.jp/shop/yachiyo/product/20170701/15"
+   },
+   {
+    "model": "U3A",
+    "how": "Same years and size; UX3 adds the X posts and tone escape.",
+    "source_url": "https://mpc-web.jp/gcfukui/pianocloud/2023/09/24/ux3-ux5/"
+   }
+  ],
+  "upgraded": [
+   {
+    "part": "frame",
+    "what_changed": "X-type back post",
+    "from_model": "U3A (same years)",
+    "source_url": "https://mpc-web.jp/gcfukui/pianocloud/2023/09/24/ux3-ux5/",
+    "confidence": "confirmed"
+   },
+   {
+    "part": "case",
+    "what_changed": "Tone escape in upper front panel",
+    "from_model": "U3A (same years)",
+    "source_url": "https://mpc-web.jp/gcfukui/pianocloud/2023/09/24/ux3-ux5/",
+    "confidence": "confirmed"
+   },
+   {
+    "part": "hammers",
+    "what_changed": "All-underfelt from later production",
+    "from_model": "early UX3",
+    "source_url": "https://www.shimamura.co.jp/shop/yachiyo/product/20170701/15",
+    "confidence": "one source"
+   }
+  ],
+  "recognise_by": "131 cm tall, 154 cm wide; slits in upper front panel; X posts.",
+  "suits": "A student or adult wanting X-post construction in the 131 cm size without paying for the UX5's extras.",
+  "not_verified": [
+   "Action: no source I opened says the action changed from the YUX or U3A. Do not claim an action upgrade.",
+   "Weight (research: 238-242 kg from Miki Gakki, not re-opened).",
+   "When in the run underfelt arrived.",
+   "Factory town (Hamamatsu or Kakegawa) is not confirmed per model; Yamaha USA says U series came from Kakegawa, a UK dealer says Hamamatsu."
+  ]
+ },
+ {
+  "code": "UX5",
+  "group": "UX line (131 cm, top grade)",
+  "priority": "A",
+  "years": "Dec 1982 - Mar 1988",
+  "serials": "about 3.65M to 4.55M",
+  "made_in": "Japan",
+  "height_cm": 131,
+  "width_cm": 154,
+  "depth_cm": 65,
+  "weight_kg": 249,
+  "unique": [
+   {
+    "claim": "True sostenuto on the middle pedal; the muffler is moved to a hand switch",
+    "plain_english": "The middle pedal holds only the notes you have already pressed. The practice muffler is worked by hand instead of a pedal.",
+    "source_url": "https://mpc-web.jp/gcfukui/pianocloud/2023/09/24/ux3-ux5/",
+    "confidence": "confirmed"
+   },
+   {
+    "claim": "Agraffes in the middle and low strings",
+    "plain_english": "Each string in the low and middle range has its own small part pressing it down, as on a grand.",
+    "source_url": "https://www.shimamura.co.jp/shop/yachiyo/product/20170701/15",
+    "confidence": "confirmed"
+   },
+   {
+    "claim": "Grand-style music desk that slides forward",
+    "plain_english": "The music desk is set forward like a grand's and opens a path for the sound.",
+    "source_url": "https://mpc-web.jp/gcfukui/pianocloud/2023/09/24/ux3-ux5/",
+    "confidence": "confirmed"
+   },
+   {
+    "claim": "X-type back post, aliquot-style string bar and all-underfelt hammers",
+    "plain_english": "X posts, extra-resonance string bar and two-layer hammer felt, per Shimamura's listing of the model.",
+    "source_url": "https://www.shimamura.co.jp/shop/saga/piano-keyboard/20200315/4458",
+    "confidence": "one source"
+   }
+  ],
+  "differs_from": [
+   {
+    "model": "YUA",
+    "how": "The YUA's middle pedal worked only the bass dampers (a bass sustain); the UX5's is a full sostenuto.",
+    "source_url": "https://www.ne.jp/asahi/sunada/pf-tuning/exinst_j.html"
+   },
+   {
+    "model": "UX3",
+    "how": "Same years and height; the UX5 adds agraffes, the sostenuto and grand-style desk.",
+    "source_url": "https://www.shimamura.co.jp/shop/yachiyo/product/20170701/15"
+   },
+   {
+    "model": "UX50Bl",
+    "how": "Next generation; same list of features per Shimamura.",
+    "source_url": "https://www.shimamura.co.jp/shop/yachiyo/product/20170701/15"
+   }
+  ],
+  "upgraded": [
+   {
+    "part": "pedals",
+    "what_changed": "Middle pedal changed from the YUA's bass-only damper to a true sostenuto",
+    "from_model": "YUA",
+    "source_url": "https://www.ne.jp/asahi/sunada/pf-tuning/exinst_j.html",
+    "confidence": "confirmed"
+   },
+   {
+    "part": "case",
+    "what_changed": "Grand-style desk",
+    "from_model": "UX3",
+    "source_url": "https://www.shimamura.co.jp/shop/yachiyo/product/20170701/15",
+    "confidence": "confirmed"
+   }
+  ],
+  "recognise_by": "Grand-style music desk set forward; hand switch for muffler; X posts behind; 154 cm wide, 131 cm tall.",
+  "suits": "An advanced student or teacher who wants a sostenuto in an upright.",
+  "not_verified": [
+   "Action: no source I opened says the action changed from the YUA. Do not claim an action upgrade.",
+   "Weight 249 kg is from a Shimamura listing (and four dealers in research).",
+   "Aliquot bar is one retailer's listing.",
+   "Factory town (Hamamatsu or Kakegawa) is not confirmed per model; Yamaha USA says U series came from Kakegawa, a UK dealer says Hamamatsu."
+  ]
+ },
+ {
+  "code": "UX30A",
+  "group": "UX line (131 cm, X back post)",
+  "priority": "A",
+  "years": "Apr 1990 - Mar 1994",
+  "serials": "about 4.80M to 5.30M",
+  "made_in": "Japan",
+  "height_cm": 131,
+  "width_cm": 153,
+  "depth_cm": 65,
+  "weight_kg": 245,
+  "unique": [
+   {
+    "claim": "Agraffes in the middle and low strings",
+    "plain_english": "The UX30Bl before it has none (Shimamura's list). Agraffes arrive on this model.",
+    "source_url": "https://www.shimamura.co.jp/shop/yachiyo/product/20170701/15",
+    "confidence": "confirmed"
+   },
+   {
+    "claim": "Special hammers with underfelt",
+    "plain_english": "Yamaha's refurbished-piano page says special hammers; Shimamura lists it as all-underfelt.",
+    "source_url": "https://www.piano-hanbai.com/lineup/",
+    "confidence": "confirmed"
+   },
+   {
+    "claim": "Grand-style music desk",
+    "plain_english": "Big desk with tone escape behind it.",
+    "source_url": "https://www.shimamura.co.jp/shop/yachiyo/product/20170701/15",
+    "confidence": "confirmed"
+   },
+   {
+    "claim": "X-type back post",
+    "plain_english": "The back posts cross in an X.",
+    "source_url": "https://www.shimamura.co.jp/shop/yachiyo/product/20170701/15",
+    "confidence": "confirmed"
+   }
+  ],
+  "differs_from": [
+   {
+    "model": "UX30Bl",
+    "how": "The UX30A adds agraffes (the UX30Bl is not in Shimamura's agraffe list) and all-underfelt hammers.",
+    "source_url": "https://www.shimamura.co.jp/shop/yachiyo/product/20170701/15"
+   },
+   {
+    "model": "UX300",
+    "how": "Next generation; the UX300 is also listed with agraffes and grand-style desk.",
+    "source_url": "https://piano.miki.co.jp/lineup/yamaha-ux300-5454361/"
+   },
+   {
+    "model": "UX50A",
+    "how": "Sibling: the UX50A has a sostenuto pedal and is bigger (156 x 66 cm, 265 kg).",
+    "source_url": "https://www.grandg.com/ggblog/topics/260719_ux50a/"
+   }
+  ],
+  "upgraded": [
+   {
+    "part": "frame",
+    "what_changed": "Agraffes added in middle and low strings",
+    "from_model": "UX30Bl",
+    "source_url": "https://www.shimamura.co.jp/shop/yachiyo/product/20170701/15",
+    "confidence": "confirmed"
+   },
+   {
+    "part": "hammers",
+    "what_changed": "Special hammers, all underfelted",
+    "from_model": "UX30Bl",
+    "source_url": "https://www.shimamura.co.jp/shop/yachiyo/product/20170701/15",
+    "confidence": "confirmed"
+   }
+  ],
+  "recognise_by": "131 cm tall, 153 cm wide; grand-style desk; agraffes inside.",
+  "suits": "A student or adult who wants agraffes and X-post construction without a sostenuto.",
+  "not_verified": [
+   "Action: no source I opened says the action changed from the UX30Bl. Do not claim an action upgrade.",
+   "Aliquot bar, overhanging bass bridge and walnut hammer mouldings: stated in the research file and the current guide but not found in any source I opened (Shimamura says only that aliquot is 'some models').",
+   "Middle pedal is a muffler: Shimamura's sostenuto list excludes the UX30A, so very likely a muffler; not stated.",
+   "Weight 245 kg from three dealers in research; Shimamura gives 245 kg for UX30Bl.",
+   "Factory town (Hamamatsu or Kakegawa) is not confirmed per model; Yamaha USA says U series came from Kakegawa, a UK dealer says Hamamatsu."
+  ]
+ },
+ {
+  "code": "YM5",
+  "group": "YM line (121 cm, Japan market)",
+  "priority": "A",
+  "years": "Sep 2001 - Dec 2010 (Silent versions: YM5S Sep 2001 - Sep 2004, YM5SC May 2005 - Aug 2006, YM5SD Sep 2006 - Dec 2010)",
+  "serials": "about 5.92M to 6.28M by Yamaha's dates; Yamaha Piano Service gives 5.85M (YM5) and 5.87M-6.18M (YM5S/SC/SD), which does not line up",
+  "made_in": "Japan",
+  "height_cm": 121,
+  "width_cm": null,
+  "depth_cm": null,
+  "weight_kg": null,
+  "unique": [
+   {
+    "claim": "Standard-series 121 cm model sold with Silent versions",
+    "plain_english": "Japanese retailers group the YM5 with the Silent 'standard series'. Most pre-loved ones are the Silent versions (YM5S, YM5SC, YM5SD).",
+    "source_url": "https://www.shimamura.co.jp/shop/shinurayasu/product/20170204/384",
+    "confidence": "one source"
+   },
+   {
+    "claim": "Black only, three pedals",
+    "plain_english": "Yamaha Piano Service lists every YM5 as black with three pedals.",
+    "source_url": "https://www.yamahapianoservice.co.jp/kaitori/piano/upright-piano-y.html",
+    "confidence": "confirmed"
+   },
+   {
+    "claim": "A different Yamaha line from the U and YU",
+    "plain_english": "The YM numbers sit between the YU1 (1997) and the b series. It is not a U1 or YU11 under another name.",
+    "source_url": "https://download.yamaha.com/files/tcm:39-1124093/",
+    "confidence": "one source"
+   }
+  ],
+  "differs_from": [
+   {
+    "model": "YM10 / YM11",
+    "how": "Same 121 cm. The YM10/YM11 line ran 1997-2006 (YM10 Aug 1997 - Jul 2001, YM11 Aug 2001 - Sep 2006) and the YM5 Sep 2001 - Dec 2010.",
+    "source_url": "https://download.yamaha.com/files/tcm:39-1124093/"
+   },
+   {
+    "model": "YU1",
+    "how": "Both are 121 cm. A shop's lineage chart equates the YM5SD with today's b121SG2; the YU1 with a YUS1SH. So the YM5 sits one grade below.",
+    "source_url": "https://www.shimamura.co.jp/shop/shinurayasu/product/20170204/384"
+   }
+  ],
+  "upgraded": [],
+  "recognise_by": "121 cm black upright; model name starts YM5; Silent versions have a letter after the 5 (S, SC, SD).",
+  "suits": "A flat or small room where a Silent 121 cm piano is wanted. Nothing else about it is sourced.",
+  "not_verified": [
+   "Width, depth, weight: no source I opened gives them.",
+   "Action, hammers, soundboard, back posts: nothing found.",
+   "What YM stands for.",
+   "Factory country: Yamaha Japan's domestic list only; not stated.",
+   "Serials: Yamaha Piano Service numbers conflict with Yamaha's dates, so quote years, not serials.",
+   "Silent unit power supply: Japan is 100 V."
+  ]
+ },
+ {
+  "code": "YU10",
+  "group": "YU10/30/50 (2001-2006)",
+  "priority": "A",
+  "years": "Aug 2001 - Sep 2006",
+  "serials": "about 5.95M to 6.18M",
+  "made_in": "Japan (Kakegawa per research)",
+  "height_cm": 121,
+  "width_cm": 152,
+  "depth_cm": 61,
+  "weight_kg": 234,
+  "unique": [
+   {
+    "claim": "Tone escape plus all-underfelt special hammers plus soft-landing fallboard",
+    "plain_english": "Sound can leave through a gap in the case. Hammers have a hard under-layer. The fallboard closes slowly.",
+    "source_url": "https://www.grandg.com/ggblog/topics/260914_yu10/",
+    "confidence": "confirmed"
+   },
+   {
+    "claim": "Sits between the 1990s UX line and today's YUS in grade",
+    "plain_english": "A dealer says it was built in the gap between the UX line and the YUS, with the tone escape of the YUS and the friendliness of the U series.",
+    "source_url": "https://www.kogapiano.com/yu10/",
+    "confidence": "one source"
+   },
+   {
+    "claim": "Many versions: Wn, WnC, MhC, SB, SEB",
+    "plain_english": "Black, walnut, walnut Chippendale, mahogany Chippendale and Silent versions all existed.",
+    "source_url": "https://download.yamaha.com/files/tcm:39-1124093/",
+    "confidence": "confirmed"
+   }
+  ],
+  "differs_from": [
+   {
+    "model": "YU1",
+    "how": "Previous 121 cm model. The YU10 adds the tone escape. It is 1 cm narrower and 6 kg heavier (152 vs 153 cm; 234 vs 228 kg).",
+    "source_url": "https://www.grandg.com/ggblog/topics/260914_yu10/"
+   },
+   {
+    "model": "YU11",
+    "how": "Next 121 cm model (Sep 2006). The YU11 has no tone escape; the YU10 is the higher grade of the two.",
+    "source_url": "https://jp.yamaha.com/products/musical_instruments/pianos/upright_pianos/yu_series/specs.html"
+   },
+   {
+    "model": "YU30",
+    "how": "Sibling, 10 cm taller, same features.",
+    "source_url": "https://mpc-web.jp/gctoyama/pianocloud/2024/06/18/yamaha-piano-history/"
+   }
+  ],
+  "upgraded": [
+   {
+    "part": "case",
+    "what_changed": "Tone escape added (also stated for the YU30 as its improvement over the YU3)",
+    "from_model": "YU1",
+    "source_url": "https://mpc-web.jp/gctoyama/pianocloud/2024/06/18/yamaha-piano-history/",
+    "confidence": "confirmed"
+   }
+  ],
+  "recognise_by": "121 cm tall, 152 cm wide; tone escape opening in the upper front panel; serial 5.95 to 6.18 million.",
+  "suits": "Families who want a 121 cm piano with a tone escape.",
+  "not_verified": [
+   "Action: no source I opened says the action changed from the YU1. Do not claim an action upgrade.",
+   "Whether a recall applies: Silent Ensemble YU10SEB pianos with serials 6,095,681-6,264,935 were recalled in 2009 (Yamaha Japan).",
+   "Kakegawa for this model: Shimamura calls the YU line Kakegawa-made."
+  ]
+ },
+ {
+  "code": "YU11",
+  "group": "YU11/YU33 (2006 on)",
+  "priority": "A",
+  "years": "Sep 2006 - current",
+  "serials": "from about 6.15M (Yamaha Piano Service: 6.18M onward)",
+  "made_in": "Japan (Kakegawa)",
+  "height_cm": 121,
+  "width_cm": 153,
+  "depth_cm": 61,
+  "weight_kg": 228,
+  "unique": [
+   {
+    "claim": "No tone escape, no lid prop, no fallboard lock",
+    "plain_english": "Yamaha Japan lists none of these. A YUS has them.",
+    "source_url": "https://jp.yamaha.com/products/musical_instruments/pianos/upright_pianos/yu_series/specs.html",
+    "confidence": "confirmed"
+   },
+   {
+    "claim": "Soft-landing fallboard and white keytops of acrylic",
+    "plain_english": "Fallboard closes slowly. Keytops are acrylic resin over phenolic black keys.",
+    "source_url": "https://jp.yamaha.com/products/musical_instruments/pianos/upright_pianos/yu_series/specs.html",
+    "confidence": "confirmed"
+   },
+   {
+    "claim": "Thick music books can be hard to rest on the desk",
+    "plain_english": "Yamaha says so on the YU11 specs page.",
+    "source_url": "https://jp.yamaha.com/products/musical_instruments/pianos/upright_pianos/yu_series/specs.html",
+    "confidence": "confirmed"
+   },
+   {
+    "claim": "Made at Yamaha's Kakegawa factory",
+    "plain_english": "Shimamura labels the YU line as Kakegawa-made.",
+    "source_url": "https://www.shimamura.co.jp/shop/yachiyo/article/product/20230820/6868",
+    "confidence": "one source"
+   }
+  ],
+  "differs_from": [
+   {
+    "model": "YU10",
+    "how": "The YU10 was the higher grade (tone escape). The YU11 is the plainer successor, 6 kg lighter (228 vs 234 kg).",
+    "source_url": "https://jp.yamaha.com/products/musical_instruments/pianos/upright_pianos/yu_series/specs.html"
+   },
+   {
+    "model": "YUS1",
+    "how": "The YUS1 adds tone escape, lid prop, fallboard lock and CFX-grade hammer felt (per Yamaha); width 152 vs 153.",
+    "source_url": "https://jp.yamaha.com/products/musical_instruments/pianos/upright_pianos/yus_series/specs.html"
+   },
+   {
+    "model": "U1 (export)",
+    "how": "Export U1 has the same 228 kg, 153 cm width and 121 cm height (Yamaha Australia).",
+    "source_url": "https://au.yamaha.com/en/products/musical_instruments/pianos/upright_pianos/u_series/specs.html"
+   }
+  ],
+  "upgraded": [],
+  "recognise_by": "121 cm tall, 153 cm wide, plain front panel with no tone-escape opening. Serial above about 6.15 million.",
+  "suits": "A beginner or small room. Yamaha Japan calls it the 121 cm model of its long-established U series.",
+  "not_verified": [
+   "Action: no source I opened says the action changed from the YU10. Do not claim an action upgrade.",
+   "All-underfelt hammers on the YU11: one dealer (MPC) says it shares the YU33's improvements; Yamaha's spec page does not list hammers.",
+   "Back posts count."
+  ]
+ },
+ {
+  "code": "YUS3",
+  "group": "YUS (2006 on)",
+  "priority": "A",
+  "years": "Sep 2006 - current",
+  "serials": "from about 6.15M",
+  "made_in": "Japan (Kakegawa)",
+  "height_cm": 131,
+  "width_cm": 152,
+  "depth_cm": 65,
+  "weight_kg": 247,
+  "unique": [
+   {
+    "claim": "Tone escape at lower front panel and behind the fallboard",
+    "plain_english": "Two openings let sound out toward the player.",
+    "source_url": "https://jp.yamaha.com/products/musical_instruments/pianos/upright_pianos/yus_series/specs.html",
+    "confidence": "confirmed"
+   },
+   {
+    "claim": "One-position lid prop and fallboard lock; soft-landing fallboard",
+    "plain_english": "A lid prop, a lock, and a slow-closing fallboard.",
+    "source_url": "https://jp.yamaha.com/products/musical_instruments/pianos/upright_pianos/yus_series/specs.html",
+    "confidence": "confirmed"
+   },
+   {
+    "claim": "Hammer felt and strings equal to Yamaha's CFX concert grand (current literature)",
+    "plain_english": "Yamaha says the felt and wire match its top concert grand. Older units may differ, so ask the year.",
+    "source_url": "https://www.nikkyo-gakki.co.jp/goods/used_piano_u3h/",
+    "confidence": "one source"
+   },
+   {
+    "claim": "Middle pedal is a muffler (the YUS5's is a sostenuto)",
+    "plain_english": "Damper, muffler and soft pedals.",
+    "source_url": "https://usa.yamaha.com/products/musical_instruments/pianos/upright_pianos/yus_series/specs.html",
+    "confidence": "confirmed"
+   }
+  ],
+  "differs_from": [
+   {
+    "model": "YU30",
+    "how": "Previous grade of 131 cm model (2001-2006). Yamaha's list shows YUS1/3/5 beginning Sep 2006, the same month the YU10/30/50 ended.",
+    "source_url": "https://download.yamaha.com/files/tcm:39-1124093/"
+   },
+   {
+    "model": "YU33",
+    "how": "Sibling: YU33 has no tone escape, lid prop or fallboard lock; 153 vs 152 cm wide; 246 vs 247 kg.",
+    "source_url": "https://jp.yamaha.com/products/musical_instruments/pianos/upright_pianos/yus_series/specs.html"
+   },
+   {
+    "model": "YUS5",
+    "how": "Sibling: YUS5 has sostenuto, ivorite keytops, tone escape in upper and lower panels; 253 kg.",
+    "source_url": "https://jp.yamaha.com/products/musical_instruments/pianos/upright_pianos/yus_series/specs.html"
+   }
+  ],
+  "upgraded": [
+   {
+    "part": "hammers",
+    "what_changed": "CFX-equivalent felt (current literature only)",
+    "from_model": "YU30",
+    "source_url": "https://www.nikkyo-gakki.co.jp/goods/used_piano_u3h/",
+    "confidence": "one source"
+   }
+  ],
+  "recognise_by": "131 cm tall, 152 cm wide; sold by Yamaha as the higher grade of the YU33; lid prop and fallboard lock.",
+  "suits": "An advanced student or teacher who wants the best 131 cm Yamaha.",
+  "not_verified": [
+   "Action: no source I opened says the action changed from the YU30. Do not claim an action upgrade.",
+   "Which hammer felt applied before about 2010.",
+   "Back posts count.",
+   "Whether the YUS1/3 came with a different width on earlier units (Yamaha lists 152 cm today)."
+  ]
+ },
+ {
+  "code": "C1X",
+  "group": "CX series (grand)",
+  "priority": "A",
+  "years": "Oct 2012 - current",
+  "serials": "Japan sequence from about 6.34M",
+  "made_in": "Japan",
+  "height_cm": 101,
+  "width_cm": 149,
+  "depth_cm": 161,
+  "weight_kg": 290,
+  "unique": [
+   {
+    "claim": "Three back posts, where the C2X to C7X have four",
+    "plain_english": "The smallest CX has one fewer back post than its larger siblings.",
+    "source_url": "https://usa.yamaha.com/products/musical_instruments/pianos/grand_pianos/cx_series/specs.html",
+    "confidence": "confirmed"
+   },
+   {
+    "claim": "CX hammers with CFX felt, aliquot stringing, Ivorite keys",
+    "plain_english": "Hammers use the same felt as Yamaha's CFX concert grand. White keys are Ivorite; black keys are ebony-toned wood.",
+    "source_url": "https://usa.yamaha.com/products/musical_instruments/pianos/grand_pianos/cx_series/features.html",
+    "confidence": "confirmed"
+   },
+   {
+    "claim": "Three lid-prop positions with a safety stop, soft-close fallboard, key lock",
+    "plain_english": "Safer and quieter closing, and you can lock the fallboard.",
+    "source_url": "https://usa.yamaha.com/products/musical_instruments/pianos/grand_pianos/cx_series/specs.html",
+    "confidence": "confirmed"
+   },
+   {
+    "claim": "Damper, sostenuto, shift pedals",
+    "plain_english": "A full sostenuto.",
+    "source_url": "https://jp.yamaha.com/products/musical_instruments/pianos/grand_pianos/cx_series/specs.html",
+    "confidence": "confirmed"
+   }
+  ],
+  "differs_from": [
+   {
+    "model": "C1 (2007-2012)",
+    "how": "C1X is the rebuilt version of the C1, with CFX-felt hammers and a new cabinet.",
+    "source_url": "https://usa.yamaha.com/products/musical_instruments/pianos/grand_pianos/cx_series/features.html"
+   },
+   {
+    "model": "C1TD",
+    "how": "Same size, older C cabinet, priced lower (Dec 2012 on).",
+    "source_url": "https://download.yamaha.com/files/tcm:39-1124089/"
+   },
+   {
+    "model": "C2X",
+    "how": "Sibling: C2X is 173 cm and 305 kg with four back posts.",
+    "source_url": "https://usa.yamaha.com/products/musical_instruments/pianos/grand_pianos/cx_series/specs.html"
+   }
+  ],
+  "upgraded": [
+   {
+    "part": "hammers",
+    "what_changed": "CFX hammer felt (Yamaha says the CX series uses the same felt as the CFX; the earlier C1 felt is not stated)",
+    "from_model": "C1",
+    "source_url": "https://usa.yamaha.com/products/musical_instruments/pianos/grand_pianos/cx_series/features.html",
+    "confidence": "one source"
+   }
+  ],
+  "recognise_by": "161 cm long; CF-style simple legs and solid pedal box; Ivorite keys.",
+  "suits": "A first grand for a room about 4 m square (Yamaha's own room rule is wall length at least ten times the piano length).",
+  "not_verified": [
+   "Action: no source I opened says the action changed from the C1. Do not claim an action upgrade. Yamaha lists the C1X action as 'made by Yamaha'.",
+   "Back frame 20% thicker is stated for C3X and above, not C1X.",
+   "Soundboard changes stated for C3X and above."
+  ]
+ },
+ {
+  "code": "U1E",
+  "group": "U1 line (121 cm)",
+  "priority": "B",
+  "years": "Dec 1965 - Mar 1970",
+  "serials": "about 0.50M to 1.00M",
+  "made_in": "Japan",
+  "height_cm": 121,
+  "width_cm": null,
+  "depth_cm": null,
+  "weight_kg": null,
+  "unique": [
+   {
+    "claim": "First U1 with three pedals",
+    "plain_english": "Yamaha Piano Service lists the U1E as the first three-pedal U1; earlier U1s had two.",
+    "source_url": "https://www.yamahapianoservice.co.jp/kaitori/piano/upright-piano-u.html",
+    "confidence": "one source"
+   }
+  ],
+  "differs_from": [
+   {
+    "model": "U1F",
+    "how": "Followed Mar 1970.",
+    "source_url": "https://download.yamaha.com/files/tcm:39-1124093/"
+   }
+  ],
+  "upgraded": [],
+  "recognise_by": "121 cm; serial 0.50 to 1.00 million",
+  "suits": "Collectors; at least 56 years old.",
+  "not_verified": [
+   "Specification details not confirmed from an opened source; see the research files.",
+   "Dimensions, weight."
+  ]
+ },
+ {
+  "code": "U1F",
+  "group": "U1 line (121 cm)",
+  "priority": "B",
+  "years": "Mar 1970 - Mar 1971",
+  "serials": "about 1.00M to 1.20M",
+  "made_in": "Japan",
+  "height_cm": 121,
+  "width_cm": null,
+  "depth_cm": null,
+  "weight_kg": null,
+  "unique": [
+   {
+    "claim": "Black, Queensland walnut or sapele",
+    "plain_english": "Three colour options.",
+    "source_url": "https://www.yamahapianoservice.co.jp/kaitori/piano/upright-piano-u.html",
+    "confidence": "confirmed"
+   }
+  ],
+  "differs_from": [
+   {
+    "model": "U1G",
+    "how": "Followed Mar 1971.",
+    "source_url": "https://download.yamaha.com/files/tcm:39-1124093/"
+   }
+  ],
+  "upgraded": [],
+  "recognise_by": "121 cm; serial 1.00 to 1.20 million",
+  "suits": "A short generation.",
+  "not_verified": [
+   "Specification details not confirmed from an opened source; see the research files."
+  ]
+ },
+ {
+  "code": "U1G",
+  "group": "U1 line (121 cm)",
+  "priority": "B",
+  "years": "Mar 1971 - May 1972",
+  "serials": "about 1.20M to 1.40M",
+  "made_in": "Japan",
+  "height_cm": 121,
+  "width_cm": 150,
+  "depth_cm": 61,
+  "weight_kg": null,
+  "unique": [
+   {
+    "claim": "About 14 months; three pedals; black, walnut or sapele",
+    "plain_english": "A short generation of just over a year.",
+    "source_url": "https://www.yamahapianoservice.co.jp/kaitori/piano/upright-piano-u.html",
+    "confidence": "confirmed"
+   }
+  ],
+  "differs_from": [
+   {
+    "model": "U1H",
+    "how": "Followed May 1972.",
+    "source_url": "https://download.yamaha.com/files/tcm:39-1124093/"
+   }
+  ],
+  "upgraded": [],
+  "recognise_by": "121 cm; serial 1.20 to 1.40 million",
+  "suits": "A short generation.",
+  "not_verified": [
+   "Width and depth: research file, one dealer.",
+   "Weight (research: about 220 kg, one dealer)."
+  ]
+ },
+ {
+  "code": "U100",
+  "group": "U1 line (121 cm)",
+  "priority": "B",
+  "years": "Mar 1994 - Aug 1997",
+  "serials": "about 5.32M to 5.55M",
+  "made_in": "Japan",
+  "height_cm": 121,
+  "width_cm": 150,
+  "depth_cm": 61,
+  "weight_kg": null,
+  "unique": [
+   {
+    "claim": "Last 121 cm U for Japan; factory Silent U100SX (1995-1997)",
+    "plain_english": "After it Yamaha renamed the line YU1.",
+    "source_url": "https://download.yamaha.com/files/tcm:39-1124093/",
+    "confidence": "confirmed"
+   },
+   {
+    "claim": "Black or woodgrain (Wn, BiC, Sa)",
+    "plain_english": "Several finishes.",
+    "source_url": "https://www.yamahapianoservice.co.jp/kaitori/piano/upright-piano-u.html",
+    "confidence": "confirmed"
+   }
+  ],
+  "differs_from": [
+   {
+    "model": "U10A",
+    "how": "Previous generation.",
+    "source_url": "https://download.yamaha.com/files/tcm:39-1124093/"
+   },
+   {
+    "model": "YU1",
+    "how": "Next model; the YU1 adds the slow-closing fallboard.",
+    "source_url": "https://piano.miki.co.jp/lineup/yamaha-yu1-5904428/"
+   }
+  ],
+  "upgraded": [],
+  "recognise_by": "121 cm; serial 5.32 to 5.55 million",
+  "suits": "A first piano from the mid 1990s.",
+  "not_verified": [
+   "Weight (research: about 214 kg, one dealer).",
+   "Underfelt hammers: stated for YU1 only."
+  ]
+ },
+ {
+  "code": "U2H",
+  "group": "U2 line (127 cm)",
+  "priority": "B",
+  "years": "May 1972 - Sep 1980",
+  "serials": "about 1.40M to 3.20M",
+  "made_in": "Japan",
+  "height_cm": 127,
+  "width_cm": null,
+  "depth_cm": null,
+  "weight_kg": null,
+  "unique": [
+   {
+    "claim": "127 cm height between the U1 and U3",
+    "plain_english": "Yamaha Piano Service lists the U2 at 127 cm.",
+    "source_url": "https://www.yamahapianoservice.co.jp/kaitori/piano/upright-piano-u.html",
+    "confidence": "confirmed"
+   }
+  ],
+  "differs_from": [
+   {
+    "model": "U1H",
+    "how": "Six cm taller.",
+    "source_url": "https://www.yamahapianoservice.co.jp/kaitori/piano/upright-piano-u.html"
+   },
+   {
+    "model": "U3H",
+    "how": "Four cm shorter.",
+    "source_url": "https://www.yamahapianoservice.co.jp/kaitori/piano/upright-piano-u.html"
+   }
+  ],
+  "upgraded": [],
+  "recognise_by": "127 cm",
+  "suits": "Rare; ask for sizing.",
+  "not_verified": [
+   "Specification details not confirmed from an opened source; see the research files."
+  ]
+ },
+ {
+  "code": "U2M",
+  "group": "U2 line (127 cm)",
+  "priority": "B",
+  "years": "Sep 1980 - Dec 1982",
+  "serials": "about 3.20M to 3.65M",
+  "made_in": "Japan",
+  "height_cm": 127,
+  "width_cm": null,
+  "depth_cm": null,
+  "weight_kg": null,
+  "unique": [
+   {
+    "claim": "127 cm, three pedals",
+    "plain_english": "127 cm, three pedals.",
+    "source_url": "https://www.yamahapianoservice.co.jp/kaitori/piano/upright-piano-u.html",
+    "confidence": "one source"
+   }
+  ],
+  "differs_from": [
+   {
+    "model": "U2H",
+    "how": "Previous",
+    "source_url": "https://download.yamaha.com/files/tcm:39-1124093/"
+   }
+  ],
+  "upgraded": [],
+  "recognise_by": "127 cm",
+  "suits": "Rare.",
+  "not_verified": [
+   "Specification details not confirmed from an opened source; see the research files."
+  ]
+ },
+ {
+  "code": "U2A",
+  "group": "U2 line (127 cm)",
+  "priority": "B",
+  "years": "Dec 1982 - Mar 1987",
+  "serials": "about 3.65M to 4.43M",
+  "made_in": "Japan",
+  "height_cm": 127,
+  "width_cm": null,
+  "depth_cm": null,
+  "weight_kg": null,
+  "unique": [
+   {
+    "claim": "127 cm, three pedals",
+    "plain_english": "127 cm, three pedals.",
+    "source_url": "https://www.yamahapianoservice.co.jp/kaitori/piano/upright-piano-u.html",
+    "confidence": "one source"
+   }
+  ],
+  "differs_from": [
+   {
+    "model": "U2M",
+    "how": "Previous",
+    "source_url": "https://download.yamaha.com/files/tcm:39-1124093/"
+   }
+  ],
+  "upgraded": [],
+  "recognise_by": "127 cm",
+  "suits": "Rare.",
+  "not_verified": [
+   "Specification details not confirmed from an opened source; see the research files."
+  ]
+ },
+ {
+  "code": "U3E",
+  "group": "U3 line (131 cm)",
+  "priority": "B",
+  "years": "May 1965 - Mar 1970",
+  "serials": "about 0.40M to 1.00M",
+  "made_in": "Japan",
+  "height_cm": 131,
+  "width_cm": null,
+  "depth_cm": null,
+  "weight_kg": null,
+  "unique": [
+   {
+    "claim": "First U3 with three pedals",
+    "plain_english": "Yamaha Piano Service lists three pedals from the U3E; black, walnut or sapele.",
+    "source_url": "https://www.yamahapianoservice.co.jp/kaitori/piano/upright-piano-u.html",
+    "confidence": "one source"
+   }
+  ],
+  "differs_from": [
+   {
+    "model": "U3F",
+    "how": "Followed Mar 1970.",
+    "source_url": "https://download.yamaha.com/files/tcm:39-1124093/"
+   }
+  ],
+  "upgraded": [],
+  "recognise_by": "131 cm",
+  "suits": "At least 56 years old.",
+  "not_verified": [
+   "Specification details not confirmed from an opened source; see the research files."
+  ]
+ },
+ {
+  "code": "U3F",
+  "group": "U3 line (131 cm)",
+  "priority": "B",
+  "years": "Mar 1970 - Mar 1971",
+  "serials": "about 1.00M to 1.20M",
+  "made_in": "Japan",
+  "height_cm": 131,
+  "width_cm": null,
+  "depth_cm": null,
+  "weight_kg": null,
+  "unique": [
+   {
+    "claim": "Black or sapele",
+    "plain_english": "Black or sapele.",
+    "source_url": "https://www.yamahapianoservice.co.jp/kaitori/piano/upright-piano-u.html",
+    "confidence": "one source"
+   }
+  ],
+  "differs_from": [
+   {
+    "model": "U3G",
+    "how": "Followed Mar 1971.",
+    "source_url": "https://download.yamaha.com/files/tcm:39-1124093/"
+   }
+  ],
+  "upgraded": [],
+  "recognise_by": "131 cm; serial 1.00 to 1.20 million",
+  "suits": "A short generation.",
+  "not_verified": [
+   "Specification details not confirmed from an opened source; see the research files."
+  ]
+ },
+ {
+  "code": "U3G",
+  "group": "U3 line (131 cm)",
+  "priority": "B",
+  "years": "Mar 1971 - Apr 1972",
+  "serials": "about 1.20M to 1.40M",
+  "made_in": "Japan",
+  "height_cm": 131,
+  "width_cm": null,
+  "depth_cm": null,
+  "weight_kg": null,
+  "unique": [
+   {
+    "claim": "Black or sapele; 13-month generation",
+    "plain_english": "Black or sapele; 13-month generation.",
+    "source_url": "https://www.yamahapianoservice.co.jp/kaitori/piano/upright-piano-u.html",
+    "confidence": "one source"
+   }
+  ],
+  "differs_from": [
+   {
+    "model": "U3H",
+    "how": "Followed Apr 1972.",
+    "source_url": "https://download.yamaha.com/files/tcm:39-1124093/"
+   }
+  ],
+  "upgraded": [],
+  "recognise_by": "131 cm; serial 1.20 to 1.40 million",
+  "suits": "A short generation.",
+  "not_verified": [
+   "Specification details not confirmed from an opened source; see the research files.",
+   "Width and depth (research: 151 x 65, one dealer)."
+  ]
+ },
+ {
+  "code": "U30Bl",
+  "group": "U30 line (131 cm)",
+  "priority": "B",
+  "years": "Apr 1987 - Sep 1989",
+  "serials": "about 4.43M to 4.75M",
+  "made_in": "Japan",
+  "height_cm": 131,
+  "width_cm": 153,
+  "depth_cm": 64,
+  "weight_kg": null,
+  "unique": [
+   {
+    "claim": "All-underfelt hammers, orange inner layer, on a 1987 example",
+    "plain_english": "A shop's 1987 U30BL has all-underfelt hammers; the 1980 U3H did not.",
+    "source_url": "https://mpc-web.jp/gctoyama/pianocloud/2021/04/09/yu33-1/",
+    "confidence": "one source"
+   },
+   {
+    "claim": "Slightly narrower than the U3A (153 vs 154 cm)",
+    "plain_english": "Slightly narrower than the U3A (153 vs 154 cm).",
+    "source_url": "https://www.pianoplaza.co.jp/products/yamaha-u30a/",
+    "confidence": "one source"
+   },
+   {
+    "claim": "Woodgrain siblings: U30Wn, Sa, Rw, BiC, MhC, ChC",
+    "plain_english": "Woodgrain siblings: U30Wn, Sa, Rw, BiC, MhC, ChC.",
+    "source_url": "https://www.yamahapianoservice.co.jp/kaitori/piano/upright-piano-u.html",
+    "confidence": "confirmed"
+   }
+  ],
+  "differs_from": [
+   {
+    "model": "U3A",
+    "how": "Previous. The U30Bl is the generation where underfelt is confirmed on a photographed piano.",
+    "source_url": "https://mpc-web.jp/gctoyama/pianocloud/2021/04/09/yu33-1/"
+   },
+   {
+    "model": "U30A",
+    "how": "Next generation.",
+    "source_url": "https://download.yamaha.com/files/tcm:39-1124093/"
+   }
+  ],
+  "upgraded": [],
+  "recognise_by": "131 cm, 153 cm wide; serial 4.43 to 4.75 million",
+  "suits": "A student at 131 cm.",
+  "not_verified": [
+   "Weight (research: about 235 kg, one dealer)."
+  ]
+ },
+ {
+  "code": "U10 woodgrain (U10Wn, U10Tk, U10WnC, U10BiC)",
+  "group": "U10 line (121 cm)",
+  "priority": "B",
+  "years": "Apr 1987 - Sep 1989 (serial range only; Yamaha's list shows U10Wn variants within the U10 generation)",
+  "serials": "about 4.43M to 4.80M",
+  "made_in": "Japan",
+  "height_cm": 121,
+  "width_cm": null,
+  "depth_cm": null,
+  "weight_kg": null,
+  "unique": [
+   {
+    "claim": "U10WnC has all-underfelt hammers per Yamaha's refurbished-piano page",
+    "plain_english": "U10WnC has all-underfelt hammers per Yamaha's refurbished-piano page.",
+    "source_url": "https://www.piano-hanbai.com/lineup/",
+    "confidence": "one source"
+   },
+   {
+    "claim": "Walnut, teak, or Chippendale-style (cat-leg) cabinets",
+    "plain_english": "Furniture-style finishes.",
+    "source_url": "https://www.yamahapianoservice.co.jp/kaitori/piano/upright-piano-u.html",
+    "confidence": "confirmed"
+   }
+  ],
+  "differs_from": [
+   {
+    "model": "U10Bl",
+    "how": "Same generation in black.",
+    "source_url": "https://www.yamahapianoservice.co.jp/kaitori/piano/upright-piano-u.html"
+   }
+  ],
+  "upgraded": [],
+  "recognise_by": "121 cm; walnut, teak or Chippendale cabinet",
+  "suits": "Where the piano is part of the furniture.",
+  "not_verified": [
+   "Specification details not confirmed from an opened source; see the research files."
+  ]
+ },
+ {
+  "code": "UX",
+  "group": "UX line (131 cm, X back post)",
+  "priority": "B",
+  "years": "May 1975 - Sep 1980",
+  "serials": "about 2.00M to 3.20M",
+  "made_in": "Japan",
+  "height_cm": 131,
+  "width_cm": 154,
+  "depth_cm": 65,
+  "weight_kg": 250,
+  "unique": [
+   {
+    "claim": "First X back post",
+    "plain_english": "Yamaha's first upright with X posts. Yamaha Piano Service lists it as a 131 cm three-pedal model.",
+    "source_url": "https://www.shimamura.co.jp/shop/shinurayasu/product/20170204/384",
+    "confidence": "confirmed"
+   },
+   {
+    "claim": "List price 550,000 yen against 300,000 yen for the U3H",
+    "plain_english": "Yamaha priced it well above the U3H.",
+    "source_url": "https://download.yamaha.com/files/tcm:39-1124093/",
+    "confidence": "confirmed"
+   }
+  ],
+  "differs_from": [
+   {
+    "model": "U3H",
+    "how": "Same height and years; the UX adds the X back posts.",
+    "source_url": "https://www.shimamura.co.jp/shop/shinurayasu/product/20170204/384"
+   },
+   {
+    "model": "YUX",
+    "how": "Followed Sep 1980.",
+    "source_url": "https://download.yamaha.com/files/tcm:39-1124093/"
+   }
+  ],
+  "upgraded": [],
+  "recognise_by": "131 cm; X posts; serial 2.00 to 3.20 million",
+  "suits": "An adult who wants the first X models.",
+  "not_verified": [
+   "Weight 250 kg: research, three dealers.",
+   "Tone escape, hammer type, middle pedal."
+  ]
+ },
+ {
+  "code": "YUX",
+  "group": "UX line (131 cm, X back post)",
+  "priority": "B",
+  "years": "Sep 1980 - Dec 1982",
+  "serials": "about 3.20M to 3.65M",
+  "made_in": "Japan",
+  "height_cm": 131,
+  "width_cm": 154,
+  "depth_cm": 65,
+  "weight_kg": null,
+  "unique": [
+   {
+    "claim": "Successor to the UX in the Yamaha lineage",
+    "plain_english": "Successor to the UX in the Yamaha lineage.",
+    "source_url": "https://www.shimamura.co.jp/shop/shinurayasu/product/20170204/384",
+    "confidence": "one source"
+   }
+  ],
+  "differs_from": [
+   {
+    "model": "UX",
+    "how": "Previous",
+    "source_url": "https://www.shimamura.co.jp/shop/shinurayasu/product/20170204/384"
+   },
+   {
+    "model": "UX3",
+    "how": "Next",
+    "source_url": "https://www.shimamura.co.jp/shop/shinurayasu/product/20170204/384"
+   }
+  ],
+  "upgraded": [],
+  "recognise_by": "131 cm",
+  "suits": "",
+  "not_verified": [
+   "Specification details not confirmed from an opened source; see the research files.",
+   "Weight (research: 240 kg, two dealers)."
+  ]
+ },
+ {
+  "code": "YUA",
+  "group": "UX line (131 cm, top grade)",
+  "priority": "B",
+  "years": "Sep 1978 - Dec 1982",
+  "serials": "about 2.68M to 3.67M",
+  "made_in": "Japan",
+  "height_cm": 131,
+  "width_cm": 154,
+  "depth_cm": 65,
+  "weight_kg": null,
+  "unique": [
+   {
+    "claim": "Middle pedal works only the bass dampers (not a muffler, not a full sostenuto)",
+    "plain_english": "Two sources say the middle pedal is a bass-side damper.",
+    "source_url": "https://www.ne.jp/asahi/sunada/pf-tuning/exinst_j.html",
+    "confidence": "confirmed"
+   },
+   {
+    "claim": "Grand-style music desk; all hammers underfelted; split pressure bar",
+    "plain_english": "A technician describes these.",
+    "source_url": "https://www.ne.jp/asahi/sunada/pf-tuning/exinst_j.html",
+    "confidence": "one source"
+   },
+   {
+    "claim": "Special spring bar in the hammer mechanism",
+    "plain_english": "A technician calls the mechanism one of a kind. His page is the only source.",
+    "source_url": "https://www.ne.jp/asahi/sunada/pf-tuning/exinst_j.html",
+    "confidence": "one source"
+   },
+   {
+    "claim": "Independent bass-damper pedal and mid-low agraffe in Shimamura's lineage",
+    "plain_english": "Independent bass-damper pedal and mid-low agraffe in Shimamura's lineage.",
+    "source_url": "https://www.shimamura.co.jp/shop/shinurayasu/product/20170204/384",
+    "confidence": "confirmed"
+   }
+  ],
+  "differs_from": [
+   {
+    "model": "UX5",
+    "how": "Next. The UX5 changed the middle pedal to a true sostenuto.",
+    "source_url": "https://www.ne.jp/asahi/sunada/pf-tuning/exinst_j.html"
+   }
+  ],
+  "upgraded": [],
+  "recognise_by": "131 cm black upright with a grand-style music desk",
+  "suits": "Advanced players who like unusual instruments.",
+  "not_verified": [
+   "Weight (research: 247 kg, three dealers).",
+   "X back post is stated in research but not in any source I opened."
+  ]
+ },
+ {
+  "code": "UX2",
+  "group": "UX line (127 cm)",
+  "priority": "B",
+  "years": "Oct 1983 - Mar 1988",
+  "serials": "about 3.85M to 4.50M",
+  "made_in": "Japan",
+  "height_cm": 127,
+  "width_cm": null,
+  "depth_cm": null,
+  "weight_kg": null,
+  "unique": [
+   {
+    "claim": "127 cm X model",
+    "plain_english": "127 cm X model.",
+    "source_url": "https://www.yamahapianoservice.co.jp/kaitori/piano/upright-piano-u.html",
+    "confidence": "one source"
+   }
+  ],
+  "differs_from": [
+   {
+    "model": "UX1",
+    "how": "6 cm taller than the UX1 (127 vs 121 cm).",
+    "source_url": "https://www.yamahapianoservice.co.jp/kaitori/piano/upright-piano-u.html"
+   }
+  ],
+  "upgraded": [],
+  "recognise_by": "127 cm",
+  "suits": "Rare.",
+  "not_verified": [
+   "Specification details not confirmed from an opened source; see the research files."
+  ]
+ },
+ {
+  "code": "YUS (1980s)",
+  "group": "UX line (121 cm)",
+  "priority": "B",
+  "years": "Sep 1980 - Dec 1982",
+  "serials": "about 3.20M to 3.65M",
+  "made_in": "Japan",
+  "height_cm": 121,
+  "width_cm": 150,
+  "depth_cm": 61,
+  "weight_kg": 218,
+  "unique": [
+   {
+    "claim": "First 121 cm in the UX1 lineage",
+    "plain_english": "Shimamura lists it first in the UX1 line.",
+    "source_url": "https://www.shimamura.co.jp/shop/shinurayasu/product/20170204/384",
+    "confidence": "confirmed"
+   },
+   {
+    "claim": "Not the same as the modern YUS1 (2006 on)",
+    "plain_english": "If a listing says YUS with no number, it is this one.",
+    "source_url": "https://download.yamaha.com/files/tcm:39-1124093/",
+    "confidence": "confirmed"
+   }
+  ],
+  "differs_from": [
+   {
+    "model": "UX1",
+    "how": "Followed Dec 1982.",
+    "source_url": "https://www.shimamura.co.jp/shop/shinurayasu/product/20170204/384"
+   }
+  ],
+  "upgraded": [],
+  "recognise_by": "121 cm, 150 cm wide",
+  "suits": "",
+  "not_verified": [
+   "X back post: not stated in any opened source.",
+   "Weight 218 kg: research, three dealers."
+  ]
+ },
+ {
+  "code": "UX10Bl",
+  "group": "UX line (121 cm)",
+  "priority": "B",
+  "years": "Apr 1988 - Mar 1990",
+  "serials": "about 4.55M to 4.85M",
+  "made_in": "Japan",
+  "height_cm": 121,
+  "width_cm": 150,
+  "depth_cm": 61,
+  "weight_kg": 225,
+  "unique": [
+   {
+    "claim": "Tone escape and all-underfelt hammers",
+    "plain_english": "A 1989 example is described by Shimamura with all-underfelt hammers.",
+    "source_url": "https://www.shimamura.co.jp/shop/yachiyo/product/20170701/15",
+    "confidence": "one source"
+   }
+  ],
+  "differs_from": [
+   {
+    "model": "UX1",
+    "how": "Previous",
+    "source_url": "https://www.shimamura.co.jp/shop/yachiyo/product/20170701/15"
+   },
+   {
+    "model": "UX10A",
+    "how": "Next",
+    "source_url": "https://download.yamaha.com/files/tcm:39-1124093/"
+   }
+  ],
+  "upgraded": [],
+  "recognise_by": "121 cm; X posts",
+  "suits": "",
+  "not_verified": [
+   "Dimension: Shimamura lists 150 x 61; the research file lists 151 x 62."
+  ]
+ },
+ {
+  "code": "UX10A",
+  "group": "UX line (121 cm)",
+  "priority": "B",
+  "years": "Apr 1990 - Mar 1994",
+  "serials": "about 4.85M to 5.30M",
+  "made_in": "Japan",
+  "height_cm": 121,
+  "width_cm": 151,
+  "depth_cm": 62,
+  "weight_kg": 230,
+  "unique": [
+   {
+    "claim": "Grand-style music desk arrives at 121 cm",
+    "plain_english": "Shimamura lists the UX10A first among 121 cm models with the large desk.",
+    "source_url": "https://www.shimamura.co.jp/shop/yachiyo/product/20170701/15",
+    "confidence": "confirmed"
+   },
+   {
+    "claim": "Yamaha's refurbished page: X posts and tone escape",
+    "plain_english": "Yamaha's refurbished page: X posts and tone escape.",
+    "source_url": "https://www.piano-hanbai.com/lineup/",
+    "confidence": "confirmed"
+   }
+  ],
+  "differs_from": [
+   {
+    "model": "UX10Bl",
+    "how": "Previous: no grand-style desk.",
+    "source_url": "https://www.shimamura.co.jp/shop/yachiyo/product/20170701/15"
+   },
+   {
+    "model": "UX100",
+    "how": "Next",
+    "source_url": "https://download.yamaha.com/files/tcm:39-1124093/"
+   }
+  ],
+  "upgraded": [],
+  "recognise_by": "121 cm with grand-style desk",
+  "suits": "",
+  "not_verified": [
+   "Weight (research: 230 kg, one dealer)."
+  ]
+ },
+ {
+  "code": "UX100",
+  "group": "UX line (121 cm)",
+  "priority": "B",
+  "years": "Mar 1994 - Aug 1997",
+  "serials": "about 5.30M to 5.55M",
+  "made_in": "Japan",
+  "height_cm": 121,
+  "width_cm": 151,
+  "depth_cm": 62,
+  "weight_kg": 232,
+  "unique": [
+   {
+    "claim": "Large desk with tone escape; last 121 cm X model",
+    "plain_english": "Large desk with tone escape; last 121 cm X model.",
+    "source_url": "https://www.shimamura.co.jp/shop/yachiyo/product/20170701/15",
+    "confidence": "confirmed"
+   }
+  ],
+  "differs_from": [
+   {
+    "model": "UX10A",
+    "how": "Previous",
+    "source_url": "https://download.yamaha.com/files/tcm:39-1124093/"
+   }
+  ],
+  "upgraded": [],
+  "recognise_by": "121 cm with grand-style desk",
+  "suits": "",
+  "not_verified": [
+   "Mahogany-effect trim (research only).",
+   "Weight (research: one dealer)."
+  ]
+ },
+ {
+  "code": "UX30Bl",
+  "group": "UX line (131 cm)",
+  "priority": "B",
+  "years": "Apr 1988 - Mar 1990",
+  "serials": "about 4.55M to 4.85M",
+  "made_in": "Japan",
+  "height_cm": 131,
+  "width_cm": 153,
+  "depth_cm": 65,
+  "weight_kg": 245,
+  "unique": [
+   {
+    "claim": "Grand-style music desk with tone escape; no agraffes",
+    "plain_english": "Shimamura's agraffe list leaves it out.",
+    "source_url": "https://www.shimamura.co.jp/shop/yachiyo/product/20170701/15",
+    "confidence": "confirmed"
+   },
+   {
+    "claim": "Weight 245 kg, 153 x 65 (1988 example)",
+    "plain_english": "Weight 245 kg, 153 x 65 (1988 example).",
+    "source_url": "https://www.shimamura.co.jp/shop/yachiyo/product/20170701/15",
+    "confidence": "confirmed"
+   }
+  ],
+  "differs_from": [
+   {
+    "model": "UX3",
+    "how": "Previous. Adds the large desk.",
+    "source_url": "https://www.shimamura.co.jp/shop/yachiyo/product/20170701/15"
+   },
+   {
+    "model": "UX30A",
+    "how": "Next. Adds agraffes.",
+    "source_url": "https://www.shimamura.co.jp/shop/yachiyo/product/20170701/15"
+   }
+  ],
+  "upgraded": [],
+  "recognise_by": "131 cm; large desk",
+  "suits": "",
+  "not_verified": [
+   "Specification details not confirmed from an opened source; see the research files."
+  ]
+ },
+ {
+  "code": "UX300",
+  "group": "UX line (131 cm)",
+  "priority": "B",
+  "years": "Mar 1994 - Aug 1997",
+  "serials": "about 5.30M to 5.55M",
+  "made_in": "Japan",
+  "height_cm": 131,
+  "width_cm": 153,
+  "depth_cm": 65,
+  "weight_kg": 250,
+  "unique": [
+   {
+    "claim": "Special hammers, X posts, agraffes, large desk with tone escape, mahogany trim",
+    "plain_english": "A 1995 example described by Miki Gakki.",
+    "source_url": "https://piano.miki.co.jp/lineup/yamaha-ux300-5454361/",
+    "confidence": "confirmed"
+   },
+   {
+    "claim": "Last 131 cm UX",
+    "plain_english": "Last 131 cm UX.",
+    "source_url": "https://download.yamaha.com/files/tcm:39-1124093/",
+    "confidence": "confirmed"
+   }
+  ],
+  "differs_from": [
+   {
+    "model": "UX30A",
+    "how": "Previous.",
+    "source_url": "https://download.yamaha.com/files/tcm:39-1124093/"
+   }
+  ],
+  "upgraded": [],
+  "recognise_by": "131 cm; mahogany ornament on the desk",
+  "suits": "Advanced students.",
+  "not_verified": [
+   "Weight 250 kg: one 1995 example."
+  ]
+ },
+ {
+  "code": "UX50Bl",
+  "group": "UX line (131 cm, top grade)",
+  "priority": "B",
+  "years": "Apr 1988 - Mar 1990",
+  "serials": "about 4.55M to 4.85M",
+  "made_in": "Japan",
+  "height_cm": 131,
+  "width_cm": null,
+  "depth_cm": null,
+  "weight_kg": null,
+  "unique": [
+   {
+    "claim": "Agraffes, sostenuto, large desk",
+    "plain_english": "Shimamura lists it with the UX5's features.",
+    "source_url": "https://www.shimamura.co.jp/shop/yachiyo/product/20170701/15",
+    "confidence": "confirmed"
+   }
+  ],
+  "differs_from": [
+   {
+    "model": "UX5",
+    "how": "Previous",
+    "source_url": "https://download.yamaha.com/files/tcm:39-1124093/"
+   },
+   {
+    "model": "UX50A",
+    "how": "Next",
+    "source_url": "https://download.yamaha.com/files/tcm:39-1124093/"
+   }
+  ],
+  "upgraded": [],
+  "recognise_by": "131 cm top grade",
+  "suits": "",
+  "not_verified": [
+   "Specification details not confirmed from an opened source; see the research files.",
+   "Weight: research gives 245-253 kg (conflict)."
+  ]
+ },
+ {
+  "code": "UX50A",
+  "group": "UX line (131 cm, top grade)",
+  "priority": "B",
+  "years": "Apr 1990 - Mar 1994",
+  "serials": "about 4.80M to 5.30M",
+  "made_in": "Japan",
+  "height_cm": 131,
+  "width_cm": 156,
+  "depth_cm": 66,
+  "weight_kg": 265,
+  "unique": [
+   {
+    "claim": "Larger cabinet, 156 x 66 cm, 265 kg",
+    "plain_english": "A 1993 example.",
+    "source_url": "https://www.grandg.com/ggblog/topics/260719_ux50a/",
+    "confidence": "confirmed"
+   },
+   {
+    "claim": "Three pedals with sostenuto; agraffes; X posts",
+    "plain_english": "Three pedals with sostenuto; agraffes; X posts.",
+    "source_url": "https://www.grandg.com/ggblog/topics/260719_ux50a/",
+    "confidence": "confirmed"
+   }
+  ],
+  "differs_from": [
+   {
+    "model": "UX5",
+    "how": "Earlier; the UX50A is bigger.",
+    "source_url": "https://www.grandg.com/ggblog/topics/260719_ux50a/"
+   }
+  ],
+  "upgraded": [],
+  "recognise_by": "131 cm, 156 cm wide",
+  "suits": "",
+  "not_verified": [
+   "Hammer 'Abel' type is a custom on that piano, not standard."
+  ]
+ },
+ {
+  "code": "UX500",
+  "group": "UX line (131 cm, top grade)",
+  "priority": "B",
+  "years": "Mar 1994 - Aug 1997",
+  "serials": "about 5.30M to 5.55M",
+  "made_in": "Japan",
+  "height_cm": 131,
+  "width_cm": 156,
+  "depth_cm": 66,
+  "weight_kg": 270,
+  "unique": [
+   {
+    "claim": "Last of the X line; sostenuto; agraffes",
+    "plain_english": "Shimamura lists it with sostenuto and agraffes.",
+    "source_url": "https://www.shimamura.co.jp/shop/yachiyo/product/20170701/15",
+    "confidence": "confirmed"
+   }
+  ],
+  "differs_from": [
+   {
+    "model": "UX50A",
+    "how": "Previous",
+    "source_url": "https://download.yamaha.com/files/tcm:39-1124093/"
+   }
+  ],
+  "upgraded": [],
+  "recognise_by": "131 cm",
+  "suits": "",
+  "not_verified": [
+   "Weight 270 kg, research only; dimensions 156 x 66 vs 154 x 65 conflict."
+  ]
+ },
+ {
+  "code": "WX series (WX1A, WX3A, WX5A, WX102R, WX106W, UX10Wn, UX30Wn, UX50Rw etc.)",
+  "group": "UX woodgrain",
+  "priority": "B",
+  "years": "Mostly Apr 1988 - Mar 1994 (Yamaha's list; per-model dates not matched)",
+  "serials": null,
+  "made_in": "Japan",
+  "height_cm": null,
+  "width_cm": null,
+  "depth_cm": null,
+  "weight_kg": null,
+  "unique": [
+   {
+    "claim": "Woodgrain or Chippendale-cabinet versions of the UX models",
+    "plain_english": "The same mechanism as the black UX of that year.",
+    "source_url": "https://download.yamaha.com/files/tcm:39-1124093/",
+    "confidence": "confirmed"
+   },
+   {
+    "claim": "WX1A and WX3A have the grand-style desk; WX3A has agraffes; WX5A has sostenuto",
+    "plain_english": "WX1A and WX3A have the grand-style desk; WX3A has agraffes; WX5A has sostenuto.",
+    "source_url": "https://www.shimamura.co.jp/shop/yachiyo/product/20170701/15",
+    "confidence": "confirmed"
+   }
+  ],
+  "differs_from": [],
+  "upgraded": [],
+  "recognise_by": "Woodgrain finish; WX in the name",
+  "suits": null,
+  "not_verified": [
+   "Specification details not confirmed from an opened source; see the research files."
+  ]
+ },
+ {
+  "code": "YU1",
+  "group": "YU line (121 cm)",
+  "priority": "B",
+  "years": "Aug 1997 - Jul 2001",
+  "serials": "about 5.52M to 5.92M",
+  "made_in": "Japan",
+  "height_cm": 121,
+  "width_cm": 153,
+  "depth_cm": 61,
+  "weight_kg": 228,
+  "unique": [
+   {
+    "claim": "All-underfelt hammers; the first YU",
+    "plain_english": "All-underfelt hammers; the first YU.",
+    "source_url": "https://piano.miki.co.jp/lineup/yamaha-yu1-5904428/",
+    "confidence": "confirmed"
+   }
+  ],
+  "differs_from": [
+   {
+    "model": "U100",
+    "how": "Previous",
+    "source_url": "https://piano.miki.co.jp/lineup/yamaha-yu1-5904428/"
+   },
+   {
+    "model": "YU10",
+    "how": "Next, adds tone escape",
+    "source_url": "https://www.grandg.com/ggblog/topics/260914_yu10/"
+   }
+  ],
+  "upgraded": [],
+  "recognise_by": "121 cm, 153 cm wide",
+  "suits": "Beginners.",
+  "not_verified": [
+   "Specification details not confirmed from an opened source; see the research files."
+  ]
+ },
+ {
+  "code": "YU3",
+  "group": "YU line (131 cm)",
+  "priority": "B",
+  "years": "Sep 1997 - Jul 2001",
+  "serials": "about 5.52M to 5.92M",
+  "made_in": "Japan",
+  "height_cm": 131,
+  "width_cm": 153,
+  "depth_cm": 65,
+  "weight_kg": 235,
+  "unique": [
+   {
+    "claim": "Soft-landing fallboard; rich mid-low tone",
+    "plain_english": "Soft-landing fallboard; rich mid-low tone.",
+    "source_url": "https://piano.miki.co.jp/lineup/yamaha-yu3-5821885/",
+    "confidence": "confirmed"
+   }
+  ],
+  "differs_from": [
+   {
+    "model": "U300",
+    "how": "Previous. The YU3 adds the slow-closing fallboard.",
+    "source_url": "https://mpc-web.jp/gctoyama/pianocloud/2024/06/18/yamaha-piano-history/"
+   },
+   {
+    "model": "YU30",
+    "how": "Next, adds tone escape",
+    "source_url": "https://mpc-web.jp/gctoyama/pianocloud/2024/06/18/yamaha-piano-history/"
+   }
+  ],
+  "upgraded": [],
+  "recognise_by": "131 cm",
+  "suits": "Students.",
+  "not_verified": [
+   "Specification details not confirmed from an opened source; see the research files."
+  ]
+ },
+ {
+  "code": "YU5",
+  "group": "YU line (131 cm, top grade)",
+  "priority": "B",
+  "years": "Aug 1997 - Jul 2001",
+  "serials": "about 5.52M to 5.92M",
+  "made_in": "Japan",
+  "height_cm": 131,
+  "width_cm": 153,
+  "depth_cm": 65,
+  "weight_kg": 241,
+  "unique": [
+   {
+    "claim": "Grand-type hammer felt, agraffes in the low and middle, pull-out music desk acting as a tone escape",
+    "plain_english": "Grand-type hammer felt, agraffes in the low and middle, pull-out music desk acting as a tone escape.",
+    "source_url": "https://piano.miki.co.jp/lineup/yamaha-yu5-5597416/",
+    "confidence": "confirmed"
+   }
+  ],
+  "differs_from": [
+   {
+    "model": "YU3",
+    "how": "Sibling: the YU5 adds agraffes and grand-type hammers.",
+    "source_url": "https://piano.miki.co.jp/lineup/yamaha-yu5-5597416/"
+   }
+  ],
+  "upgraded": [],
+  "recognise_by": "131 cm with a pull-out desk",
+  "suits": "Advanced students.",
+  "not_verified": [
+   "Specification details not confirmed from an opened source; see the research files."
+  ]
+ },
+ {
+  "code": "YU30",
+  "group": "YU10/30/50 (2001-2006)",
+  "priority": "B",
+  "years": "Aug 2001 - Sep 2006",
+  "serials": "about 5.95M to 6.18M",
+  "made_in": "Japan",
+  "height_cm": 131,
+  "width_cm": 152,
+  "depth_cm": 65,
+  "weight_kg": 242,
+  "unique": [
+   {
+    "claim": "Tone escape added",
+    "plain_english": "Tone escape added.",
+    "source_url": "https://mpc-web.jp/gctoyama/pianocloud/2024/06/18/yamaha-piano-history/",
+    "confidence": "confirmed"
+   }
+  ],
+  "differs_from": [
+   {
+    "model": "YU3",
+    "how": "Previous",
+    "source_url": "https://mpc-web.jp/gctoyama/pianocloud/2024/06/18/yamaha-piano-history/"
+   },
+   {
+    "model": "YU33",
+    "how": "Next",
+    "source_url": "https://download.yamaha.com/files/tcm:39-1124093/"
+   }
+  ],
+  "upgraded": [],
+  "recognise_by": "131 cm; tone escape",
+  "suits": "",
+  "not_verified": [
+   "Weight 242 kg: research (dealer)."
+  ]
+ },
+ {
+  "code": "YU50",
+  "group": "YU10/30/50 (2001-2006)",
+  "priority": "B",
+  "years": "Aug 2001 - Sep 2006",
+  "serials": "about 5.95M to 6.18M",
+  "made_in": "Japan",
+  "height_cm": 131,
+  "width_cm": 152,
+  "depth_cm": 65,
+  "weight_kg": 249,
+  "unique": [
+   {
+    "claim": "Top grade; no sostenuto (damper, muffler, soft)",
+    "plain_english": "From a dealer's listing in research.",
+    "source_url": "https://www.yamahapianoservice.co.jp/kaitori/piano/upright-piano-y.html",
+    "confidence": "one source"
+   }
+  ],
+  "differs_from": [
+   {
+    "model": "YUS5",
+    "how": "Replaced by YUS5 (Sep 2006)",
+    "source_url": "https://download.yamaha.com/files/tcm:39-1124093/"
+   }
+  ],
+  "upgraded": [],
+  "recognise_by": "131 cm",
+  "suits": "",
+  "not_verified": [
+   "Keytops, hammers, agraffes: research only; weight 249 kg."
+  ]
+ },
+ {
+  "code": "YU33",
+  "group": "YU11/YU33 (2006 on)",
+  "priority": "B",
+  "years": "Sep 2006 - current",
+  "serials": "from about 6.15M",
+  "made_in": "Japan",
+  "height_cm": 131,
+  "width_cm": 153,
+  "depth_cm": 65,
+  "weight_kg": 246,
+  "unique": [
+   {
+    "claim": "Five back posts, underfelt hammers with two felt types in the treble, nickel-plated pins, larger desk",
+    "plain_english": "These are changes against a 1980 U3H.",
+    "source_url": "https://mpc-web.jp/gctoyama/pianocloud/2021/04/09/yu33-1/",
+    "confidence": "confirmed"
+   },
+   {
+    "claim": "No tone escape, lid prop or fallboard lock",
+    "plain_english": "No tone escape, lid prop or fallboard lock.",
+    "source_url": "https://jp.yamaha.com/products/musical_instruments/pianos/upright_pianos/yu_series/specs.html",
+    "confidence": "confirmed"
+   }
+  ],
+  "differs_from": [
+   {
+    "model": "YUS3",
+    "how": "Higher grade",
+    "source_url": "https://jp.yamaha.com/products/musical_instruments/pianos/upright_pianos/yus_series/specs.html"
+   }
+  ],
+  "upgraded": [],
+  "recognise_by": "131 cm, 153 cm wide",
+  "suits": "Students.",
+  "not_verified": [
+   "Specification details not confirmed from an opened source; see the research files."
+  ]
+ },
+ {
+  "code": "YUS1",
+  "group": "YUS (2006 on)",
+  "priority": "B",
+  "years": "Sep 2006 - current",
+  "serials": "from about 6.15M",
+  "made_in": "Japan",
+  "height_cm": 121,
+  "width_cm": 152,
+  "depth_cm": 62,
+  "weight_kg": 229,
+  "unique": [
+   {
+    "claim": "Tone escape at lower front panel and behind fallboard; lid prop; fallboard lock",
+    "plain_english": "Tone escape at lower front panel and behind fallboard; lid prop; fallboard lock.",
+    "source_url": "https://jp.yamaha.com/products/musical_instruments/pianos/upright_pianos/yus_series/specs.html",
+    "confidence": "confirmed"
+   }
+  ],
+  "differs_from": [
+   {
+    "model": "YU11",
+    "how": "Higher grade",
+    "source_url": "https://jp.yamaha.com/products/musical_instruments/pianos/upright_pianos/yus_series/specs.html"
+   }
+  ],
+  "upgraded": [],
+  "recognise_by": "121 cm; lid prop",
+  "suits": "",
+  "not_verified": [
+   "Specification details not confirmed from an opened source; see the research files."
+  ]
+ },
+ {
+  "code": "YUS5",
+  "group": "YUS (2006 on)",
+  "priority": "B",
+  "years": "Sep 2006 - current",
+  "serials": "from about 6.15M",
+  "made_in": "Japan",
+  "height_cm": 131,
+  "width_cm": 152,
+  "depth_cm": 65,
+  "weight_kg": 253,
+  "unique": [
+   {
+    "claim": "Sostenuto middle pedal; Ivorite white keytops, ebony-tone wood black keys; tone escape in upper and lower front panels; no lid prop",
+    "plain_english": "Sostenuto middle pedal; Ivorite white keytops, ebony-tone wood black keys; tone escape in upper and lower front panels; no lid prop.",
+    "source_url": "https://jp.yamaha.com/products/musical_instruments/pianos/upright_pianos/yus_series/specs.html",
+    "confidence": "confirmed"
+   }
+  ],
+  "differs_from": [
+   {
+    "model": "YUS3",
+    "how": "Sibling",
+    "source_url": "https://jp.yamaha.com/products/musical_instruments/pianos/upright_pianos/yus_series/specs.html"
+   }
+  ],
+  "upgraded": [],
+  "recognise_by": "131 cm; sostenuto; no lid prop",
+  "suits": "Advanced students.",
+  "not_verified": [
+   "Agraffes: sources disagree."
+  ]
+ },
+ {
+  "code": "YU10 variants (Wn, WnC, MhC, SB, SEB)",
+  "group": "YU10/30/50 (2001-2006)",
+  "priority": "B",
+  "years": "Aug 2001 - Sep 2006 (YU10WnC to Jul 2006)",
+  "serials": null,
+  "made_in": "Japan",
+  "height_cm": 121,
+  "width_cm": null,
+  "depth_cm": null,
+  "weight_kg": null,
+  "unique": [
+   {
+    "claim": "Walnut, Chippendale cabinets and Silent versions",
+    "plain_english": "Walnut, Chippendale cabinets and Silent versions.",
+    "source_url": "https://download.yamaha.com/files/tcm:39-1124093/",
+    "confidence": "confirmed"
+   },
+   {
+    "claim": "SEB Silent Ensemble recalled 2009, serials 6,095,681-6,264,935",
+    "plain_english": "Yamaha replaced the part free.",
+    "source_url": "https://www.yamaha.co.jp/service/2009/091110.html",
+    "confidence": "confirmed"
+   }
+  ],
+  "differs_from": [],
+  "upgraded": [],
+  "recognise_by": "Check the letters after YU10",
+  "suits": "",
+  "not_verified": [
+   "Specification details not confirmed from an opened source; see the research files."
+  ]
+ },
+ {
+  "code": "YU30LE / BM / CE (limited editions)",
+  "group": "YU10/30/50 (2001-2006)",
+  "priority": "B",
+  "years": "LE Mar-Dec 2002; BM Mar 2002 - Apr 2004; CE May 2004 - Sep 2005",
+  "serials": null,
+  "made_in": "Japan",
+  "height_cm": 131,
+  "width_cm": 152,
+  "depth_cm": 65,
+  "weight_kg": 242,
+  "unique": [
+   {
+    "claim": "Limited editions of the YU30",
+    "plain_english": "What LE, BM and CE add is not stated in any opened source.",
+    "source_url": "https://download.yamaha.com/files/tcm:39-1124093/",
+    "confidence": "confirmed"
+   }
+  ],
+  "differs_from": [],
+  "upgraded": [],
+  "recognise_by": "Limited edition on the YU30",
+  "suits": "",
+  "not_verified": [
+   "Meaning of BM/CE; trim and keytops (research only)."
+  ]
+ },
+ {
+  "code": "U1 / U3 (export)",
+  "group": "Export",
+  "priority": "B",
+  "years": "continuous to today",
+  "serials": null,
+  "made_in": "Japan",
+  "height_cm": 121,
+  "width_cm": 153,
+  "depth_cm": 62,
+  "weight_kg": 228,
+  "unique": [
+   {
+    "claim": "Export U1: 5 back posts, soft-close fallboard (AU); U3 246 kg",
+    "plain_english": "Export U1: 5 back posts, soft-close fallboard (AU); U3 246 kg.",
+    "source_url": "https://au.yamaha.com/en/products/musical_instruments/pianos/upright_pianos/u_series/specs.html",
+    "confidence": "confirmed"
+   }
+  ],
+  "differs_from": [],
+  "upgraded": [],
+  "recognise_by": "Sold new in Australia",
+  "suits": "",
+  "not_verified": [
+   "Back posts (dealer claim)"
+  ]
+ },
+ {
+  "code": "U1J (Indonesian)",
+  "group": "Export",
+  "priority": "B",
+  "years": "by 2010 - ",
+  "serials": null,
+  "made_in": "Indonesia (per dealers)",
+  "height_cm": 121,
+  "width_cm": 152,
+  "depth_cm": 62,
+  "weight_kg": null,
+  "unique": [
+   {
+    "claim": "Indonesian-built; width 152 cm",
+    "plain_english": "Yamaha Australia lists U1J.",
+    "source_url": "https://au.yamaha.com/en/products/musical_instruments/pianos/upright_pianos/u_series/specs.html",
+    "confidence": "confirmed"
+   }
+  ],
+  "differs_from": [],
+  "upgraded": [],
+  "recognise_by": "J prefix",
+  "suits": "",
+  "not_verified": [
+   "Weight, back posts."
+  ]
+ },
+ {
+  "code": "G1B / G1E",
+  "group": "G series (grand)",
+  "priority": "B",
+  "years": "G1B Apr 1988 - Sep 1990; G1E Oct 1990 - Sep 1994",
+  "serials": null,
+  "made_in": "Japan",
+  "height_cm": 101,
+  "width_cm": 149,
+  "depth_cm": 161,
+  "weight_kg": 290,
+  "unique": [
+   {
+    "claim": "Three pedals incl. sostenuto; practice muffler on Japanese examples",
+    "plain_english": "Three pedals incl. sostenuto; practice muffler on Japanese examples.",
+    "source_url": "https://download.yamaha.com/files/tcm:39-1124089/",
+    "confidence": "one source"
+   }
+  ],
+  "differs_from": [],
+  "upgraded": [],
+  "recognise_by": "161 cm grand",
+  "suits": "A home grand.",
+  "not_verified": [
+   "Dimensions and features are from the research file (grands.md); only the years are checked against Yamaha Japan's list."
+  ]
+ },
+ {
+  "code": "G2E / G2A / G2B",
+  "group": "G series (grand)",
+  "priority": "B",
+  "years": "G2E Jan 1971 - Sep 1985; G2A Sep 1985 - Mar 1988; G2B Apr 1988 - Sep 1990; G2E Oct 1990 - Sep 1994",
+  "serials": null,
+  "made_in": "Japan",
+  "height_cm": 101,
+  "width_cm": 148,
+  "depth_cm": 173,
+  "weight_kg": 300,
+  "unique": [
+   {
+    "claim": "Same letter used twice: 1971-85 and 1990-94 differ (often two pedals vs three)",
+    "plain_english": "Same letter used twice: 1971-85 and 1990-94 differ (often two pedals vs three).",
+    "source_url": "https://download.yamaha.com/files/tcm:39-1124089/",
+    "confidence": "confirmed"
+   }
+  ],
+  "differs_from": [],
+  "upgraded": [],
+  "recognise_by": "169-173 cm",
+  "suits": "",
+  "not_verified": [
+   "Dimensions and features are from the research file (grands.md); only the years are checked against Yamaha Japan's list."
+  ]
+ },
+ {
+  "code": "G3E / G3A / G3B",
+  "group": "G series (grand)",
+  "priority": "B",
+  "years": "G3E Jan 1971 - Sep 1985; G3A Sep 1985 - Mar 1988; G3B Apr 1988 - Sep 1990; G3E Oct 1990 - Sep 1994",
+  "serials": null,
+  "made_in": "Japan",
+  "height_cm": 101,
+  "width_cm": 149,
+  "depth_cm": 183,
+  "weight_kg": 315,
+  "unique": [
+   {
+    "claim": "Letter E reused",
+    "plain_english": "Letter E reused.",
+    "source_url": "https://download.yamaha.com/files/tcm:39-1124089/",
+    "confidence": "confirmed"
+   }
+  ],
+  "differs_from": [],
+  "upgraded": [],
+  "recognise_by": "183 cm",
+  "suits": "",
+  "not_verified": [
+   "Dimensions and features are from the research file (grands.md); only the years are checked against Yamaha Japan's list."
+  ]
+ },
+ {
+  "code": "G5E / G5A / G5B",
+  "group": "G series (grand)",
+  "priority": "B",
+  "years": "G5E Jan 1971 - Sep 1985; G5A Sep 1985 - Mar 1988; G5B Apr 1988 - Sep 1990; G5E Oct 1990 - Sep 1994",
+  "serials": null,
+  "made_in": "Japan",
+  "height_cm": 101,
+  "width_cm": 149,
+  "depth_cm": 200,
+  "weight_kg": 340,
+  "unique": [
+   {
+    "claim": "Letter E reused",
+    "plain_english": "Letter E reused.",
+    "source_url": "https://download.yamaha.com/files/tcm:39-1124089/",
+    "confidence": "confirmed"
+   }
+  ],
+  "differs_from": [],
+  "upgraded": [],
+  "recognise_by": "200 cm",
+  "suits": "",
+  "not_verified": [
+   "Dimensions and features are from the research file (grands.md); only the years are checked against Yamaha Japan's list."
+  ]
+ },
+ {
+  "code": "C1 / C1L / C1 (2007)",
+  "group": "C series (grand)",
+  "priority": "B",
+  "years": "C1 Oct 1994 - Sep 1999; C1L Oct 1999 - Jun 2007; C1 Jun 2007 - Aug 2012",
+  "serials": null,
+  "made_in": "Japan",
+  "height_cm": 101,
+  "width_cm": 149,
+  "depth_cm": 161,
+  "weight_kg": 290,
+  "unique": [
+   {
+    "claim": "Three generations, then replaced by the C1X",
+    "plain_english": "Three generations, then replaced by the C1X.",
+    "source_url": "https://download.yamaha.com/files/tcm:39-1124089/",
+    "confidence": "confirmed"
+   }
+  ],
+  "differs_from": [],
+  "upgraded": [],
+  "recognise_by": "161 cm",
+  "suits": "",
+  "not_verified": [
+   "Dimensions and features are from the research file (grands.md); only the years are checked against Yamaha Japan's list."
+  ]
+ },
+ {
+  "code": "C2 / C2L / C2 (2007)",
+  "group": "C series (grand)",
+  "priority": "B",
+  "years": "C2 Oct 1994 - Sep 1999; C2L Oct 1999 - Jun 2007; C2 Jun 2007 - Aug 2012",
+  "serials": null,
+  "made_in": "Japan",
+  "height_cm": 101,
+  "width_cm": 149,
+  "depth_cm": 173,
+  "weight_kg": 300,
+  "unique": [
+   {
+    "claim": "Replaced by C2X",
+    "plain_english": "Replaced by C2X.",
+    "source_url": "https://download.yamaha.com/files/tcm:39-1124089/",
+    "confidence": "confirmed"
+   }
+  ],
+  "differs_from": [],
+  "upgraded": [],
+  "recognise_by": "173 cm",
+  "suits": "",
+  "not_verified": [
+   "Dimensions and features are from the research file (grands.md); only the years are checked against Yamaha Japan's list."
+  ]
+ },
+ {
+  "code": "C3 (1967-1999)",
+  "group": "C series (grand)",
+  "priority": "B",
+  "years": "C3 Jul 1967 - Dec 1970; C3B Jan 1971 - Sep 1979; C3 Oct 1979 - Jan 1985; C3A Jan 1985 - Aug 1988; C3B Sep 1988 - Sep 1990; C3E Oct 1990 - Sep 1994; C3 Oct 1994 - Sep 1999",
+  "serials": null,
+  "made_in": "Japan",
+  "height_cm": 101,
+  "width_cm": 149,
+  "depth_cm": 186,
+  "weight_kg": 320,
+  "unique": [
+   {
+    "claim": "Launched alongside the CF concert grand in Nov 1967",
+    "plain_english": "Yamaha says the C3 was introduced with the CF.",
+    "source_url": "https://hub.yamaha.com/pianos/p-history/a-brief-history-of-yamaha-pianos/",
+    "confidence": "confirmed"
+   }
+  ],
+  "differs_from": [],
+  "upgraded": [],
+  "recognise_by": "186 cm from Oct 1979",
+  "suits": "",
+  "not_verified": [
+   "Dimensions and features are from the research file (grands.md); only the years are checked against Yamaha Japan's list.",
+   "Superlative in the current guide ('no other grand has been made in as many generations') is not sourced."
+  ]
+ },
+ {
+  "code": "C3L / C3LA / C3 (2007) / C3A / C3XA",
+  "group": "C series (grand)",
+  "priority": "B",
+  "years": "C3L Oct 1999 - Jun 2007; C3LA Oct 2003 - Jun 2007; C3 Jun 2007 - Aug 2012; C3A Jun 2007 - May 2008; C3XA Sep 2008 - Jul 2012",
+  "serials": null,
+  "made_in": "Japan",
+  "height_cm": 101,
+  "width_cm": 149,
+  "depth_cm": 186,
+  "weight_kg": 320,
+  "unique": [
+   {
+    "claim": "C3XA: soundboard, ribs and back posts re-specified (Yamaha)",
+    "plain_english": "C3XA: soundboard, ribs and back posts re-specified (Yamaha).",
+    "source_url": "https://download.yamaha.com/files/tcm:39-1124089/",
+    "confidence": "one source"
+   }
+  ],
+  "differs_from": [],
+  "upgraded": [],
+  "recognise_by": "186 cm",
+  "suits": "",
+  "not_verified": [
+   "Dimensions and features are from the research file (grands.md); only the years are checked against Yamaha Japan's list."
+  ]
+ },
+ {
+  "code": "C3X",
+  "group": "CX series (grand)",
+  "priority": "B",
+  "years": "Oct 2012 - current",
+  "serials": null,
+  "made_in": "Japan",
+  "height_cm": 101,
+  "width_cm": 149,
+  "depth_cm": 186,
+  "weight_kg": 320,
+  "unique": [
+   {
+    "claim": "Back frame about 20% thicker; CFX-method soundboard",
+    "plain_english": "Yamaha's own wording.",
+    "source_url": "https://usa.yamaha.com/products/musical_instruments/pianos/grand_pianos/cx_series/features.html",
+    "confidence": "confirmed"
+   }
+  ],
+  "differs_from": [],
+  "upgraded": [],
+  "recognise_by": "186 cm",
+  "suits": "",
+  "not_verified": [
+   "Dimensions: Yamaha Japan list/spec."
+  ]
+ },
+ {
+  "code": "C2X",
+  "group": "CX series (grand)",
+  "priority": "B",
+  "years": "Oct 2012 - current",
+  "serials": null,
+  "made_in": "Japan",
+  "height_cm": 101,
+  "width_cm": 149,
+  "depth_cm": 173,
+  "weight_kg": 305,
+  "unique": [
+   {
+    "claim": "Four back posts",
+    "plain_english": "Four back posts.",
+    "source_url": "https://usa.yamaha.com/products/musical_instruments/pianos/grand_pianos/cx_series/specs.html",
+    "confidence": "confirmed"
+   }
+  ],
+  "differs_from": [],
+  "upgraded": [],
+  "recognise_by": "173 cm",
+  "suits": "",
+  "not_verified": []
+ },
+ {
+  "code": "C5 line",
+  "group": "C series (grand)",
+  "priority": "B",
+  "years": "C5 Oct 1979 - 1985 etc.",
+  "serials": null,
+  "made_in": "Japan",
+  "height_cm": 101,
+  "width_cm": 149,
+  "depth_cm": 200,
+  "weight_kg": 340,
+  "unique": [
+   {
+    "claim": "14 cm longer than the C3",
+    "plain_english": "14 cm longer than the C3.",
+    "source_url": "https://download.yamaha.com/files/tcm:39-1124089/",
+    "confidence": "confirmed"
+   }
+  ],
+  "differs_from": [],
+  "upgraded": [],
+  "recognise_by": "200 cm",
+  "suits": "",
+  "not_verified": [
+   "Dimensions and features are from the research file (grands.md); only the years are checked against Yamaha Japan's list."
+  ]
+ },
+ {
+  "code": "C6 line",
+  "group": "C series (grand)",
+  "priority": "B",
+  "years": "C6 Oct 1994 - 2007 etc.",
+  "serials": null,
+  "made_in": "Japan",
+  "height_cm": 102,
+  "width_cm": 154,
+  "depth_cm": 212,
+  "weight_kg": 400,
+  "unique": [
+   {
+    "claim": "Added to the lineup in 1994",
+    "plain_english": "Added to the lineup in 1994.",
+    "source_url": "https://download.yamaha.com/files/tcm:39-1124089/",
+    "confidence": "confirmed"
+   }
+  ],
+  "differs_from": [],
+  "upgraded": [],
+  "recognise_by": "212 cm",
+  "suits": "",
+  "not_verified": [
+   "Dimensions and features are from the research file (grands.md); only the years are checked against Yamaha Japan's list."
+  ]
+ },
+ {
+  "code": "C7 line",
+  "group": "C series (grand)",
+  "priority": "B",
+  "years": "C7 Dec 1967 onward",
+  "serials": null,
+  "made_in": "Japan",
+  "height_cm": 102,
+  "width_cm": 155,
+  "depth_cm": 227,
+  "weight_kg": 395,
+  "unique": [
+   {
+    "claim": "Semi-concert size",
+    "plain_english": "Semi-concert size.",
+    "source_url": "https://download.yamaha.com/files/tcm:39-1124089/",
+    "confidence": "confirmed"
+   }
+  ],
+  "differs_from": [],
+  "upgraded": [],
+  "recognise_by": "227 cm",
+  "suits": "",
+  "not_verified": [
+   "Dimensions and features are from the research file (grands.md); only the years are checked against Yamaha Japan's list."
+  ]
+ },
+ {
+  "code": "A1 / A1R / A1L",
+  "group": "Entry grand",
+  "priority": "B",
+  "years": "Oct 1993 - Feb 2011",
+  "serials": null,
+  "made_in": "Japan",
+  "height_cm": 99,
+  "width_cm": 146,
+  "depth_cm": 149,
+  "weight_kg": 269,
+  "unique": [
+   {
+    "claim": "Japan's smallest domestic Yamaha grand of its time",
+    "plain_english": "Japan's smallest domestic Yamaha grand of its time.",
+    "source_url": "https://download.yamaha.com/files/tcm:39-1124089/",
+    "confidence": "one source"
+   }
+  ],
+  "differs_from": [],
+  "upgraded": [],
+  "recognise_by": "149 cm",
+  "suits": "",
+  "not_verified": [
+   "Dimensions and features are from the research file (grands.md); only the years are checked against Yamaha Japan's list."
+  ]
+ },
+ {
+  "code": "Z1 / Z1B",
+  "group": "Entry grand",
+  "priority": "B",
+  "years": "Nov 2003 - Feb 2007",
+  "serials": null,
+  "made_in": "Japan",
+  "height_cm": 101,
+  "width_cm": 146,
+  "depth_cm": 151,
+  "weight_kg": 273,
+  "unique": [
+   {
+    "claim": "Two pedals, no sostenuto",
+    "plain_english": "Two pedals, no sostenuto.",
+    "source_url": "https://download.yamaha.com/files/tcm:39-1124089/",
+    "confidence": "one source"
+   }
+  ],
+  "differs_from": [],
+  "upgraded": [],
+  "recognise_by": "151 cm",
+  "suits": "",
+  "not_verified": [
+   "Dimensions and features are from the research file (grands.md); only the years are checked against Yamaha Japan's list."
+  ]
+ },
+ {
+  "code": "GB1K",
+  "group": "Entry grand",
+  "priority": "B",
+  "years": "Mar 2011 (Japan) - Dec 2025 per a retailer notice",
+  "serials": null,
+  "made_in": "Indonesia",
+  "height_cm": 99,
+  "width_cm": 146,
+  "depth_cm": 151,
+  "weight_kg": 261,
+  "unique": [
+   {
+    "claim": "Made in Indonesia",
+    "plain_english": "Made in Indonesia.",
+    "source_url": "https://download.yamaha.com/files/tcm:39-1124089/",
+    "confidence": "one source"
+   }
+  ],
+  "differs_from": [],
+  "upgraded": [],
+  "recognise_by": "151 cm",
+  "suits": "",
+  "not_verified": [
+   "Indonesian production end: one retailer notice and press reports, not a Yamaha statement."
+  ]
+ },
+ {
+  "code": "GC1 / GC2",
+  "group": "Entry grand",
+  "priority": "B",
+  "years": "GC1S Japan 2002-2012 (silent only); export GC1 and GC2 from 2009",
+  "serials": null,
+  "made_in": "Japan",
+  "height_cm": 101,
+  "width_cm": 149,
+  "depth_cm": 161,
+  "weight_kg": 290,
+  "unique": [
+   {
+    "claim": "Made in Japan; simpler cabinet",
+    "plain_english": "Made in Japan; simpler cabinet.",
+    "source_url": "https://download.yamaha.com/files/tcm:39-1124089/",
+    "confidence": "one source"
+   }
+  ],
+  "differs_from": [],
+  "upgraded": [],
+  "recognise_by": "161 cm",
+  "suits": "",
+  "not_verified": [
+   "Dimensions and features are from the research file (grands.md); only the years are checked against Yamaha Japan's list."
+  ]
+ },
+ {
+  "code": "S series (S3X, S6X etc.)",
+  "group": "SX series (grand)",
+  "priority": "B",
+  "years": "S4 1994 onward; SX 2017",
+  "serials": null,
+  "made_in": "Japan",
+  "height_cm": null,
+  "width_cm": null,
+  "depth_cm": null,
+  "weight_kg": null,
+  "unique": [
+   {
+    "claim": "A.R.E. rim and CFX-type soundboard on SX",
+    "plain_english": "A.R.E. rim and CFX-type soundboard on SX.",
+    "source_url": "https://usa.yamaha.com/products/musical_instruments/pianos/grand_pianos/cx_series/features.html",
+    "confidence": "one source"
+   }
+  ],
+  "differs_from": [],
+  "upgraded": [],
+  "recognise_by": "",
+  "suits": "",
+  "not_verified": [
+   "Dimensions and features are from the research file (grands.md); only the years are checked against Yamaha Japan's list."
+  ]
+ }
+]
