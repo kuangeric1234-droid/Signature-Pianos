@@ -19,7 +19,7 @@ Communication assets/
   Letterhead/                SignaturePianos_Letterhead.pdf (sample letter + blank sheet), .docx (Word), src/
   Business card/             SignaturePianos_Business Card_90x55_bleed.pdf (front + back, 3 mm bleed), src/
   Email signature/           signature.html, signature-logo@2x.png, preview.png
-  Buyer guide/               The Yamaha buyer's guide (33-page A4 PDF), its source, drawings and sourced research
+  Buyer guide/               The Yamaha buyer's guide (22-page A4 PDF, print and web), its source, drawings and research
 Fonts/
   Italianno/                 Script. The original TTF, Web/ woff2, OFL.txt
   Noto Serif Display/        Display. Variable originals; Static/ and Web/ hold the ExtraCondensed (width 62.5) Regular and Medium

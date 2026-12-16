@@ -62,7 +62,7 @@ module.exports = async (req, res) => {
     `- [Delivery and warranty](${SITE_URL}/services/delivery-warranty.html): White-glove delivery and the 10-year warranty.`,
     `- [Tuning and servicing](${SITE_URL}/services/tuning-servicing.html): Tuning and care for pianos across Melbourne.`,
     `- [How old is my piano?](${SITE_URL}/serial-number-lookup.html): Yamaha and Kawai serial number lookup, from the makers' own charts.`,
-    `- [Free Yamaha buyer's guide](${SITE_URL}/guide): Every Yamaha upright and grand from 1970 to today, and what to check before you buy.`,
+    `- [Free Yamaha buyer's guide](${SITE_URL}/guide): The Yamaha uprights and grands from Japan you are likely to meet, 1970 to today, model by model, and what to check before you buy.`,
     `- [Find a teacher](${SITE_URL}/teachers.html): Piano teachers across Melbourne, via TeachMusic.`,
     `- [About](${SITE_URL}/about.html): Who we are and how we help.`,
     `- [Blog](${SITE_URL}/blog): Buying advice and piano care from the showroom.`,
