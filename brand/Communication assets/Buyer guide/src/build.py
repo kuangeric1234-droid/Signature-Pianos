@@ -7,7 +7,8 @@ printed to a tagged PDF with Chromium.
 Run from the repo root:  python "brand/Communication assets/Buyer guide/src/build.py"
 That writes the print PDF and its web edition next to this folder, the website's copy and cover image in
 media/guides/, page previews in src/previews/ (page-NN.png at print size, phone-NN.png at 390 px wide),
-and reports anything past a page edge, text under 9 pt, colliding text, and every link in the PDF.
+and reports any page number that does not match its page, anything past a page edge, text under 9 pt,
+colliding text, and every link in the PDF.
 
 A draft of another source (for example a redesign in guide3.src.html) never touches the published files:
   python ".../build.py" --src guide3      writes src/guide3.html, src/guide3-draft.pdf and src/previews3/ only.
@@ -50,8 +51,8 @@ def inline(html):
 
 def set_metadata(doc):
     """Title, author and language, so a phone or screen reader names the guide properly."""
-    doc.set_metadata({'title': TITLE, 'author': 'Signature Pianos', 'subject': "A buyer's guide to Yamaha uprights and grands made in Japan, 1970 to today",
-                      'keywords': 'Yamaha, piano, upright, grand, U1, U3, buyer guide, Melbourne', 'creator': 'Signature Pianos', 'producer': ''})
+    doc.set_metadata({'title': TITLE, 'author': 'Signature Pianos', 'subject': "A buyer's guide to Yamaha's U and YU uprights from Japan, 1954 to today, and its grands",
+                      'keywords': 'Yamaha, piano, upright, grand, U1, U2, U3, UX, YU, YUS, buyer guide, Melbourne', 'creator': 'Signature Pianos', 'producer': ''})
     doc.xref_set_key(doc.pdf_catalog(), 'Lang', '(en-AU)')
     doc.xref_set_key(doc.pdf_catalog(), 'ViewerPreferences', '<</DisplayDocTitle true>>')
 
@@ -106,6 +107,29 @@ def report_links(pdf):
     return goto, uris
 
 
+def check_pages(html):
+    """Page numbers are written by hand in the source. Each must match the order of the sections: every folio,
+    every contents line, every page in Find your model and Find your piano, and every "page N" link."""
+    order = {k: i for i, k in enumerate(re.findall(r'<section class="page" id="([^"]+)">', html), 1)}
+    bad = []
+    for m in re.finditer(r'<section class="page" id="([^"]+)">(.*?)</section>', html, re.S):
+        for pn in re.findall(r'<span class="pn">([^<]*)</span>', m.group(2)):
+            if pn != str(order[m.group(1)]):
+                bad.append(f'folio of {m.group(1)} says {pn}, is page {order[m.group(1)]}')
+    pats = [r'<div class="pg"><a href="#([^"]+)">([^<]*)</a>', r'<a href="#([^"]+)"><span>[^<]*</span><b>([^<]*)</b>',
+            r'<a class="ln" href="#([^"]+)">page&nbsp;([^<]*)</a>', r'href="#([^"]+)">[^<]*</a> on page (\d+)',
+            r'<a class="ln" href="#([^"]+)">pages (\d+)&nbsp;to']
+    refs = 0
+    for pat in pats:
+        for target, num in re.findall(pat, html):
+            refs += 1
+            if target not in order or num != str(order[target]):
+                bad.append(f'#{target} is given as page {num}, is page {order.get(target)}')
+    for b in bad:
+        print('PAGEREF', b)
+    print(f'page numbers: {refs} references and {len(order)} pages checked, {len(bad)} wrong')
+
+
 def render(html_path, pdf_path, prev):
     """Print html_path to pdf_path, run the checks and write page and phone previews into prev."""
     from PIL import Image
@@ -137,6 +161,7 @@ def render(html_path, pdf_path, prev):
 
 def main():
     html = inline((SRC / 'guide.src.html').read_text(encoding='utf-8'))
+    check_pages(html)
     (SRC / 'guide.html').write_text(html, encoding='utf-8')
     render(SRC / 'guide.html', OUT_PDF, SRC / 'previews')
     web_pdf()
@@ -150,7 +175,9 @@ def draft(name):
     out_pdf = SRC / f'{name}-draft.pdf'
     prev = SRC / ('previews' + name.removeprefix('guide'))
     assert name != 'guide' and prev.name != 'previews' and out_pdf != OUT_PDF, 'a draft must not overwrite the published guide'
-    out_html.write_text(inline((SRC / f'{name}.src.html').read_text(encoding='utf-8')), encoding='utf-8')
+    html = inline((SRC / f'{name}.src.html').read_text(encoding='utf-8'))
+    check_pages(html)
+    out_html.write_text(html, encoding='utf-8')
     render(out_html, out_pdf, prev)
     report_links(out_pdf)
 
